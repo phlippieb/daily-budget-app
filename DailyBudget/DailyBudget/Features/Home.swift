@@ -7,31 +7,41 @@ struct Home: View {
   @EnvironmentObject private var currentDate: CurrentDate
   @EnvironmentObject private var whatsNew: WhatsNewController
   @EnvironmentObject private var navigation: NavigationState
+  @Environment(\.modelContext) private var modelContext
   
   @State private var editingBudget: BudgetModel??
   @State private var didAutoNavigate = false
+  @State private var showingSettings = false
+  
+  private var primaryBudget: BudgetModel? {
+    PrimaryBudgetManager.currentPrimary(in: modelContext)
+  }
+  
+  private var nonPrimaryBudgets: [BudgetModel] {
+    guard let primary = primaryBudget else { return budgets }
+    return budgets.filter { $0.uuid != primary.uuid }
+  }
   
   private var activeBudgets: [BudgetModel] {
-    budgets
+    nonPrimaryBudgets
       .active(on: currentDate.value.calendarDate)
       .sortedByNewest
   }
   
   private var upcomingBudgets: [BudgetModel] {
-    budgets
+    nonPrimaryBudgets
       .upcoming(on: currentDate.value.calendarDate)
       .sortedByNewest
   }
   
   private var pastBudgets: [BudgetModel] {
-    budgets
+    nonPrimaryBudgets
       .past(on: currentDate.value.calendarDate)
       .sortedByNewest
   }
   
   var body: some View {
     NavigationStack(path: $navigation.viewingBudget) {
-      // MARK: Budgets list
       Group {
         if budgets.isEmpty {
           Button("Add a budget") {
@@ -43,6 +53,10 @@ struct Home: View {
               WhatsNew()
             }
             
+            if let primary = primaryBudget, primary.firstDay <= currentDate.value.calendarDate {
+              PrimaryBudgetSection(budget: primary)
+            }
+            
             budgetsSection("Current budgets", activeBudgets)
             budgetsSection("Upcoming budgets", upcomingBudgets)
             budgetsSection("Past budgets", pastBudgets)
@@ -51,13 +65,12 @@ struct Home: View {
       }
       .frame(maxWidth: .infinity, maxHeight: .infinity)
       
-      // MARK: Title, toolbar, and adding a new budget
       .navigationTitle("Budgets")
       .navigationBarTitleDisplayMode(.inline)
       
       .toolbar {
         ToolbarItemGroup(placement: .topBarLeading) {
-          Button(action: onSettingsTapped) {
+          Button(action: { showingSettings = true }) {
             Image(systemName: "gearshape")
           }
         }
@@ -72,18 +85,23 @@ struct Home: View {
         EditBudget(budget: $editingBudget)
       }
       
+      .sheet(isPresented: $showingSettings) {
+        Settings()
+      }
+      
       // MARK: Navigation
       .navigationDestination(for: BudgetModel.self) {
         ViewBudget(budget: $0)
       }
       
-      // MARK: Auto-nav if there is only one budget
+      // MARK: Auto-nav to primary or single active budget
       .onAppear {
-        if
-          navigation.viewingBudget.isEmpty,
-          activeBudgets.count == 1,
-          !didAutoNavigate {
-          didAutoNavigate = true
+        guard navigation.viewingBudget.isEmpty, !didAutoNavigate else { return }
+        didAutoNavigate = true
+        
+        if let primary = primaryBudget {
+          navigation.viewingBudget = [primary]
+        } else if activeBudgets.count == 1 {
           navigation.viewingBudget = [activeBudgets[0]]
         }
       }
@@ -120,19 +138,50 @@ struct Home: View {
   }
 }
 
+// MARK: Primary budget section -
+
+private struct PrimaryBudgetSection: View {
+  let budget: BudgetModel
+  
+  @EnvironmentObject private var currentDate: CurrentDate
+  
+  private var info: BudgetProgressInfo {
+    .init(budget: budget, date: currentDate.value.calendarDate)
+  }
+  
+  var body: some View {
+    Section {
+      NavigationLink(value: budget) {
+        HStack(spacing: 12) {
+          Image(systemName: "star.fill")
+            .foregroundStyle(.yellow)
+          
+          VStack(alignment: .leading, spacing: 4) {
+            HStack {
+              Text(budget.name).font(.headline)
+              Spacer()
+              Text(info.isActive ? "Today" : "Summary").font(.caption).foregroundStyle(.secondary)
+            }
+            
+            AmountText(
+              amount: info.currentAllowance,
+              wholePartFont: .title2
+            )
+            .bold()
+            .foregroundStyle(info.currentAllowance < 0 ? .red : .green)
+          }
+        }
+      }
+    } header: {
+      Label("Primary budget", systemImage: "star.fill")
+    }
+  }
+}
+
 // MARK: Actions -
 private extension Home {
   func onAddBudget() {
     editingBudget = .some(nil)
-  }
-  
-  func onSettingsTapped() {
-    guard
-      let url = URL(string: UIApplication.openSettingsURLString),
-      UIApplication.shared.canOpenURL(url)
-    else { return }
-    
-    UIApplication.shared.open(url)
   }
 }
 

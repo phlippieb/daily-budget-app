@@ -19,8 +19,8 @@ struct WhatsNew: View {
       )
       
       Text("")
-      Text("Decimal editing").font(.headline)
-      Text("A much-needed update! You can now edit the amounts for budgets and expenses to two decimal places.")
+      Text("Primary budgets").font(.headline)
+      Text("Your most-used budget is now always at your fingertips. A primary budget is auto-created each month with your usual amount. You can add expenses to it from widgets and Shortcuts. Add separate budgets for trips or special purposes — they work the same as before.")
       
       HStack {
         Spacer()

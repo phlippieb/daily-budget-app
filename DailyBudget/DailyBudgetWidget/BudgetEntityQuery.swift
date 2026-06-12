@@ -10,11 +10,24 @@ struct BudgetEntityQuery: EntityQuery {
 
   /// Returns the initial results shown when a list of options backed by this query is presented.
   func suggestedEntities() async throws -> [BudgetEntity] {
-    try await fetchEntities()
-      .filter {
-        BudgetProgressInfo(budget: $0, date: .today).isActive
-      }
-      .map { BudgetEntity(budget: $0) }
+    let all = try await fetchEntities()
+    let today = CalendarDate.today
+    
+    let active = all.filter {
+      BudgetProgressInfo(budget: $0, date: today).isActive
+    }
+    
+    var result = [BudgetEntity]()
+    let shared = UserDefaults(suiteName: "dev.phlippieb.dailbudgetapp")
+    if
+      let uuidString = shared?.string(forKey: "primary_budget_uuid"),
+      let uuid = UUID(uuidString: uuidString),
+      let primary = all.first(where: { $0.uuid == uuid }) {
+      result.append(BudgetEntity(budget: primary))
+    }
+    result.append(contentsOf: active.map(BudgetEntity.init))
+    
+    return result
   }
 }
 

@@ -16,7 +16,13 @@ extension NavigationState {
         let budget = budgets.first(where: { $0.uuid.uuidString == uuid }),
         viewingBudget.last != budget
       else { return }
+      viewingBudget.append(budget)
       
+    case .viewPrimaryBudget:
+      guard
+        let budget = PrimaryBudgetManager.currentPrimary(in: modelContext),
+        viewingBudget.last != budget
+      else { return }
       viewingBudget.append(budget)
       
     default:

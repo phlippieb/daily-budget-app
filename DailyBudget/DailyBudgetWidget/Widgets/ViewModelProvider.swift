@@ -1,19 +1,33 @@
+import Foundation
+
 struct ViewModelProvider {
   let displayedBudget: BudgetEntry.DisplayedBudget
   var budgets: () -> [BudgetModel]
   
   var viewModel: BudgetSummaryViewModel? {
+    let allBudgets = budgets()
+    
     switch displayedBudget {
     case .noneSelected:
-      // NOTE: User *has* to choose a budget, otherwise tap action has
-      // unexpected consequences.
-      return nil
+      return primaryBudgetViewModel(from: allBudgets)
     case .placeholder:
       return .placeholder
     case .model(let id):
-      guard let budget = budgets().first(where: { $0.uuid == id }) else { return nil }
+      guard let budget = allBudgets.first(where: { $0.uuid == id }) else { return nil }
       return BudgetProgressInfo(budget: budget, date: .today).summaryViewModel
     }
+  }
+  
+  private func primaryBudgetViewModel(from allBudgets: [BudgetModel]) -> BudgetSummaryViewModel? {
+    let shared = UserDefaults(suiteName: "dev.phlippieb.dailbudgetapp")
+    guard
+      let uuidString = shared?.string(forKey: "primary_budget_uuid"),
+      let uuid = UUID(uuidString: uuidString),
+      let primary = allBudgets.first(where: { $0.uuid == uuid })
+    else {
+      return nil
+    }
+    return BudgetProgressInfo(budget: primary, date: .today).summaryViewModel
   }
 }
 

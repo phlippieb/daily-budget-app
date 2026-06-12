@@ -5,10 +5,12 @@ struct ViewBudget: View {
   @State var budget: BudgetModel
   
   @EnvironmentObject private var currentDate: CurrentDate
+  @Environment(\.modelContext) private var modelContext
   
   @State private var editingBudget: BudgetModel??
   @State private var editingExpense: ExpenseModel??
   @State private var showingTip = false
+  @State private var isPrimary = false
   
   private var info: BudgetProgressInfo {
     .init(budget: budget, date: currentDate.value.calendarDate)
@@ -35,6 +37,24 @@ struct ViewBudget: View {
       Section("Budget info") {
         BudgetInfo(budget: budget, editingBudget: $editingBudget)
       }
+      
+      if isPrimary {
+        Section {
+          LabeledContent("Status") {
+            Label("Primary budget", systemImage: "star.fill")
+              .foregroundStyle(.yellow)
+          }
+        }
+      } else {
+        Section {
+          Button(action: onSetAsPrimary) {
+            HStack {
+              Image(systemName: "star")
+              Text("Set as primary budget")
+            }
+          }
+        }
+      }
     }
     .headerProminence(.increased)
     
@@ -46,7 +66,9 @@ struct ViewBudget: View {
         .asyncAfter(deadline: .now() + 0.3) {
           showingTip = true
         }
+      isPrimary = PrimaryBudgetManager.currentPrimary(in: modelContext)?.uuid == budget.uuid
     }
+    
     .animation(
       .bouncy, value: (info.summaryViewModel.tip != nil && showingTip)
     )
@@ -60,6 +82,11 @@ struct ViewBudget: View {
         expense: $editingExpense,
         associatedBudget: info.budget)
     }
+  }
+  
+  private func onSetAsPrimary() {
+    PrimaryBudgetManager.setPrimary(budget)
+    isPrimary = true
   }
 }
 

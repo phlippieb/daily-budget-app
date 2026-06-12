@@ -12,6 +12,8 @@ enum NotableUpdate: Int, CaseIterable {
   case tipsEtc
   /// 1.5. adds decimals to amount editing
   case decimals
+  /// 2.0 adds primary budgets
+  case primaryBudgets
 }
 
 extension NotableUpdate {
@@ -24,6 +26,7 @@ extension NotableUpdate {
     case .widgets: return "1.3"
     case .tipsEtc: return "1.4"
     case .decimals: return "1.5"
+    case .primaryBudgets: return "2.0"
     }
   }
 }

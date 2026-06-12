@@ -1,6 +1,7 @@
 import SwiftUI
 import SwiftData
 import WidgetKit
+import AppIntents
 
 @main
 struct DailyBudgetApp: App {
@@ -23,6 +24,7 @@ struct DailyBudgetApp: App {
           for: Notification.Name.NSCalendarDayChanged
         )) { _ in
           currentDate.value = .now
+          PrimaryBudgetManager.autoCreateIfNeeded(context: container.mainContext)
         }
       
       // MARK: Provide What's New controller
@@ -45,7 +47,27 @@ struct DailyBudgetApp: App {
         .onOpenURL { url in
           navigation.handle(url: url, in: container.mainContext)
         }
+      
+      // MARK: Migration and auto-creation
+        .onAppear {
+          PrimaryBudgetManager.migrateExistingUserIfNeeded(context: container.mainContext)
+          PrimaryBudgetManager.autoCreateIfNeeded(context: container.mainContext)
+        }
     }
+  }
+}
+
+struct DailyBudgetAppShortcutsProvider: AppShortcutsProvider {
+  static var appShortcuts: [AppShortcut] {
+    AppShortcut(
+      intent: AddExpenseIntent(),
+      phrases: [
+        "Add an expense to my budget with \(.applicationName)",
+        "Log an expense with \(.applicationName)",
+      ],
+      shortTitle: "Add Expense",
+      systemImageName: "plus.circle"
+    )
   }
 }
 

@@ -1,940 +1,2564 @@
-// !$*UTF8*$!
-{
-	archiveVersion = 1;
-	classes = {
-	};
-	objectVersion = 56;
-	objects = {
-
-/* Begin PBXBuildFile section */
-		0A20A3D72C243A780028E5C2 /* BudgetListItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3D62C243A780028E5C2 /* BudgetListItem.swift */; };
-		0A20A3D92C243AB20028E5C2 /* BudgetProgressInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3D82C243AB20028E5C2 /* BudgetProgressInfo.swift */; };
-		0A20A3DC2C243CAA0028E5C2 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3DB2C243CAA0028E5C2 /* DateExtensions.swift */; };
-		0A20A3E62C2471290028E5C2 /* ExpenseListItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3E52C2471290028E5C2 /* ExpenseListItem.swift */; };
-		0A20B1232C29731D00A26FBD /* ViewExpenses.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20B1222C29731D00A26FBD /* ViewExpenses.swift */; };
-		0A20B1252C2993CE00A26FBD /* Settings.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 0A20B1242C2993CE00A26FBD /* Settings.bundle */; };
-		0A2F5EE92C4EADA5008BB369 /* AppVersionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EE82C4EADA5008BB369 /* AppVersionTests.swift */; };
-		0A2F5EEB2C4EB34F008BB369 /* DoubleExtensionsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EEA2C4EB34F008BB369 /* DoubleExtensionsTests.swift */; };
-		0A2F5EED2C4EB86B008BB369 /* AppVersion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EEC2C4EB86B008BB369 /* AppVersion.swift */; };
-		0A2F5EEF2C4EE202008BB369 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EEE2C4EE202008BB369 /* AppInfo.swift */; };
-		0A2F5EF42C4F9A00008BB369 /* BudgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CBF2C4170D300AE921C /* BudgetEntry.swift */; };
-		0A2F5EFC2C4FB5C1008BB369 /* WhatsNewControllerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EFB2C4FB5C1008BB369 /* WhatsNewControllerTests.swift */; };
-		0A2F5EFE2C4FC269008BB369 /* WhatsNewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EFD2C4FC269008BB369 /* WhatsNewController.swift */; };
-		0A2F5F002C4FC297008BB369 /* NotableUpdate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EFF2C4FC297008BB369 /* NotableUpdate.swift */; };
-		0A2F5F022C4FC2F9008BB369 /* NotableUpdatePersistenceProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5F012C4FC2F9008BB369 /* NotableUpdatePersistenceProvider.swift */; };
-		0A3381382C32FF3B00FC378F /* BudgetSummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3381372C32FF3B00FC378F /* BudgetSummaryViewModel.swift */; };
-		0A3CABB02C300DD300ECD1F1 /* ColorExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3CABAF2C300DD300ECD1F1 /* ColorExtensions.swift */; };
-		0A3CABB22C31700900ECD1F1 /* UnitProvidingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3CABB12C31700900ECD1F1 /* UnitProvidingTests.swift */; };
-		0A3CABB42C31BE7400ECD1F1 /* ViewBudget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3CABB32C31BE7400ECD1F1 /* ViewBudget.swift */; };
-		0A451D0D2C62619200583173 /* AppUrl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A451D0C2C62619200583173 /* AppUrl.swift */; };
-		0A451D0E2C6264FF00583173 /* AppUrl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A451D0C2C62619200583173 /* AppUrl.swift */; };
-		0A4621ED2C64AB5F00E4AD97 /* AppUrlTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A4621EC2C64AB5F00E4AD97 /* AppUrlTests.swift */; };
-		0A4621EE2C64AE0A00E4AD97 /* OptionalExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB672C259C46004847AE /* OptionalExtensions.swift */; };
-		0A5946DF2C4555F000724E32 /* WhatsNew.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A5946DE2C4555F000724E32 /* WhatsNew.swift */; };
-		0A70641F2C4A659F00D95DE7 /* SharedUserDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A70641E2C4A659F00D95DE7 /* SharedUserDefaults.swift */; };
-		0A7B10962C24356D00474F10 /* DailyBudgetApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7B10952C24356D00474F10 /* DailyBudgetApp.swift */; };
-		0A7B109A2C24356F00474F10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A7B10992C24356F00474F10 /* Assets.xcassets */; };
-		0A7B109D2C24356F00474F10 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A7B109C2C24356F00474F10 /* Preview Assets.xcassets */; };
-		0A7B10C62C24390600474F10 /* Home.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7B10C52C24390600474F10 /* Home.swift */; };
-		0A7EFA952C3DA10600641E34 /* DoubleExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7EFA942C3DA10600641E34 /* DoubleExtensions.swift */; };
-		0A9AE4EC2C4155F00093FAAE /* BudgetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB622C258CBC004847AE /* BudgetModel.swift */; };
-		0A9AE4ED2C4155FC0093FAAE /* ExpenseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB642C258D3E004847AE /* ExpenseModel.swift */; };
-		0A9AE4EE2C41560C0093FAAE /* CalendarDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB6D2C26A424004847AE /* CalendarDate.swift */; };
-		0A9AE4EF2C4156130093FAAE /* BudgetProgressInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3D82C243AB20028E5C2 /* BudgetProgressInfo.swift */; };
-		0A9AE4F02C4156360093FAAE /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A20A3DB2C243CAA0028E5C2 /* DateExtensions.swift */; };
-		0A9AE4F12C4156420093FAAE /* UnitProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB692C25A5EE004847AE /* UnitProviding.swift */; };
-		0AB5FF0B2C247C2400499D30 /* EditExpense.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB5FF0A2C247C2400499D30 /* EditExpense.swift */; };
-		0AD291DD2C60F960000836F9 /* AvailableAndSpentTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EF82C4FA20A008BB369 /* AvailableAndSpentTodayWidgetView.swift */; };
-		0AD291E02C60F968000836F9 /* AvailableTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EF52C4FA19F008BB369 /* AvailableTodayWidgetView.swift */; };
-		0AD291E22C60F975000836F9 /* SpentTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3A16622C5FDD9700B2068B /* SpentTodayWidgetView.swift */; };
-		0AD291E32C60F9A9000836F9 /* AvailableTodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD723C02C3463630015ABE6 /* AvailableTodayWidget.swift */; };
-		0AD291E42C60F9B5000836F9 /* AvailableTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EF52C4FA19F008BB369 /* AvailableTodayWidgetView.swift */; };
-		0AD291E52C60F9BE000836F9 /* SpentTodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3A16642C60AAD800B2068B /* SpentTodayWidget.swift */; };
-		0AD291E62C60F9CA000836F9 /* SpentTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3A16622C5FDD9700B2068B /* SpentTodayWidgetView.swift */; };
-		0AD291E72C60F9D8000836F9 /* AvailableAndSpentTodayWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A2F5EF82C4FA20A008BB369 /* AvailableAndSpentTodayWidgetView.swift */; };
-		0AD291E82C60F9DB000836F9 /* AvailableAndSpentTodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CCB2C42B2C200AE921C /* AvailableAndSpentTodayWidget.swift */; };
-		0AD291E92C60FA21000836F9 /* ViewModelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD291DB2C60F94F000836F9 /* ViewModelProvider.swift */; };
-		0AD291EA2C60FA34000836F9 /* ViewModelProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD291DB2C60F94F000836F9 /* ViewModelProvider.swift */; };
-		0AD291EC2C610D3B000836F9 /* NavigationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD291EB2C610D3B000836F9 /* NavigationState.swift */; };
-		0AD723952C33E8220015ABE6 /* UIFontExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD723942C33E8220015ABE6 /* UIFontExtensions.swift */; };
-		0AD723BA2C3463630015ABE6 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AD723B92C3463630015ABE6 /* WidgetKit.framework */; };
-		0AD723BC2C3463630015ABE6 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0AD723BB2C3463630015ABE6 /* SwiftUI.framework */; };
-		0AD723BF2C3463630015ABE6 /* DailyBudgetWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD723BE2C3463630015ABE6 /* DailyBudgetWidgetBundle.swift */; };
-		0AD723C32C3463650015ABE6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0AD723C22C3463650015ABE6 /* Assets.xcassets */; };
-		0AD723C72C3463650015ABE6 /* DailyBudgetWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0AD723B72C3463630015ABE6 /* DailyBudgetWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		0AE90CC32C41712700AE921C /* BudgetEntity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CB92C416F0500AE921C /* BudgetEntity.swift */; };
-		0AE90CC42C41713500AE921C /* BudgetEntityQuery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CBB2C416FA700AE921C /* BudgetEntityQuery.swift */; };
-		0AE90CC52C41714000AE921C /* SelectBudgetIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CBD2C41709C00AE921C /* SelectBudgetIntent.swift */; };
-		0AE90CC62C41714400AE921C /* BudgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CBF2C4170D300AE921C /* BudgetEntry.swift */; };
-		0AE90CC72C41714700AE921C /* DailyBudgetWidgetTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AE90CC12C41710100AE921C /* DailyBudgetWidgetTimelineProvider.swift */; };
-		0AE90CC92C41924C00AE921C /* DoubleExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A7EFA942C3DA10600641E34 /* DoubleExtensions.swift */; };
-		0AE90CCA2C4192F900AE921C /* AmountText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFFEEE82C32A586000D810F /* AmountText.swift */; };
-		0AE90CCD2C42B3B500AE921C /* BudgetSummaryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3381372C32FF3B00FC378F /* BudgetSummaryViewModel.swift */; };
-		0AE90CCE2C42B3C400AE921C /* ColorExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3CABAF2C300DD300ECD1F1 /* ColorExtensions.swift */; };
-		0AED67AF2C2944F700E5E941 /* CurrentDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AED67AE2C2944F700E5E941 /* CurrentDate.swift */; };
-		0AFD72322C26AFF200FF89D7 /* BudgetModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFD72312C26AFF200FF89D7 /* BudgetModelTests.swift */; };
-		0AFD72342C26B9A600FF89D7 /* BudgetProgressInfoTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFD72332C26B9A600FF89D7 /* BudgetProgressInfoTests.swift */; };
-		0AFEFB612C258570004847AE /* EditBudget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB602C258570004847AE /* EditBudget.swift */; };
-		0AFEFB632C258CBC004847AE /* BudgetModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB622C258CBC004847AE /* BudgetModel.swift */; };
-		0AFEFB652C258D3E004847AE /* ExpenseModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB642C258D3E004847AE /* ExpenseModel.swift */; };
-		0AFEFB682C259C46004847AE /* OptionalExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB672C259C46004847AE /* OptionalExtensions.swift */; };
-		0AFEFB6A2C25A5EE004847AE /* UnitProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB692C25A5EE004847AE /* UnitProviding.swift */; };
-		0AFEFB6C2C25D128004847AE /* ArrayExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB6B2C25D128004847AE /* ArrayExtensions.swift */; };
-		0AFEFB6E2C26A424004847AE /* CalendarDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB6D2C26A424004847AE /* CalendarDate.swift */; };
-		0AFEFB702C26A4EC004847AE /* CalendarDateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFEFB6F2C26A4EC004847AE /* CalendarDateTests.swift */; };
-		0AFFEEE92C32A586000D810F /* AmountText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AFFEEE82C32A586000D810F /* AmountText.swift */; };
-		9F121ABA2EAA8C61000096CB /* BudgetsList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F121AB92EAA8C5F000096CB /* BudgetsList.swift */; };
-/* End PBXBuildFile section */
-
-/* Begin PBXContainerItemProxy section */
-		0A7B10A32C24356F00474F10 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 0A7B108A2C24356D00474F10 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 0A7B10912C24356D00474F10;
-			remoteInfo = DailyBudget;
-		};
-		0AD723C52C3463650015ABE6 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 0A7B108A2C24356D00474F10 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 0AD723B62C3463630015ABE6;
-			remoteInfo = DailyBudgetWidgetExtension;
-		};
-/* End PBXContainerItemProxy section */
-
-/* Begin PBXCopyFilesBuildPhase section */
-		0AD723C82C3463650015ABE6 /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				0AD723C72C3463650015ABE6 /* DailyBudgetWidgetExtension.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXCopyFilesBuildPhase section */
-
-/* Begin PBXFileReference section */
-		0A20A3D62C243A780028E5C2 /* BudgetListItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetListItem.swift; sourceTree = "<group>"; };
-		0A20A3D82C243AB20028E5C2 /* BudgetProgressInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetProgressInfo.swift; sourceTree = "<group>"; };
-		0A20A3DB2C243CAA0028E5C2 /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateExtensions.swift; sourceTree = "<group>"; };
-		0A20A3E52C2471290028E5C2 /* ExpenseListItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseListItem.swift; sourceTree = "<group>"; };
-		0A20B1222C29731D00A26FBD /* ViewExpenses.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewExpenses.swift; sourceTree = "<group>"; };
-		0A20B1242C2993CE00A26FBD /* Settings.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Settings.bundle; sourceTree = "<group>"; };
-		0A2F5EE82C4EADA5008BB369 /* AppVersionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersionTests.swift; sourceTree = "<group>"; };
-		0A2F5EEA2C4EB34F008BB369 /* DoubleExtensionsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoubleExtensionsTests.swift; sourceTree = "<group>"; };
-		0A2F5EEC2C4EB86B008BB369 /* AppVersion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppVersion.swift; sourceTree = "<group>"; };
-		0A2F5EEE2C4EE202008BB369 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
-		0A2F5EF52C4FA19F008BB369 /* AvailableTodayWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvailableTodayWidgetView.swift; sourceTree = "<group>"; };
-		0A2F5EF82C4FA20A008BB369 /* AvailableAndSpentTodayWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvailableAndSpentTodayWidgetView.swift; sourceTree = "<group>"; };
-		0A2F5EFB2C4FB5C1008BB369 /* WhatsNewControllerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNewControllerTests.swift; sourceTree = "<group>"; };
-		0A2F5EFD2C4FC269008BB369 /* WhatsNewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNewController.swift; sourceTree = "<group>"; };
-		0A2F5EFF2C4FC297008BB369 /* NotableUpdate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotableUpdate.swift; sourceTree = "<group>"; };
-		0A2F5F012C4FC2F9008BB369 /* NotableUpdatePersistenceProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotableUpdatePersistenceProvider.swift; sourceTree = "<group>"; };
-		0A3381372C32FF3B00FC378F /* BudgetSummaryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetSummaryViewModel.swift; sourceTree = "<group>"; };
-		0A3A16622C5FDD9700B2068B /* SpentTodayWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpentTodayWidgetView.swift; sourceTree = "<group>"; };
-		0A3A16642C60AAD800B2068B /* SpentTodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpentTodayWidget.swift; sourceTree = "<group>"; };
-		0A3CABAF2C300DD300ECD1F1 /* ColorExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorExtensions.swift; sourceTree = "<group>"; };
-		0A3CABB12C31700900ECD1F1 /* UnitProvidingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitProvidingTests.swift; sourceTree = "<group>"; };
-		0A3CABB32C31BE7400ECD1F1 /* ViewBudget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewBudget.swift; sourceTree = "<group>"; };
-		0A3D31D22C2EC21000E17CB4 /* DailyBudget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DailyBudget.entitlements; sourceTree = "<group>"; };
-		0A3D31D32C2EC2AB00E17CB4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		0A451D0C2C62619200583173 /* AppUrl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUrl.swift; sourceTree = "<group>"; };
-		0A4621EC2C64AB5F00E4AD97 /* AppUrlTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppUrlTests.swift; sourceTree = "<group>"; };
-		0A5946DE2C4555F000724E32 /* WhatsNew.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhatsNew.swift; sourceTree = "<group>"; };
-		0A70641E2C4A659F00D95DE7 /* SharedUserDefaults.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedUserDefaults.swift; sourceTree = "<group>"; };
-		0A7B10922C24356D00474F10 /* DailyBudget.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DailyBudget.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		0A7B10952C24356D00474F10 /* DailyBudgetApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBudgetApp.swift; sourceTree = "<group>"; };
-		0A7B10992C24356F00474F10 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		0A7B109C2C24356F00474F10 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		0A7B10A22C24356F00474F10 /* DailyBudgetTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DailyBudgetTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		0A7B10C52C24390600474F10 /* Home.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Home.swift; sourceTree = "<group>"; };
-		0A7EFA942C3DA10600641E34 /* DoubleExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoubleExtensions.swift; sourceTree = "<group>"; };
-		0A9AE4EB2C4155C60093FAAE /* DailyBudgetWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DailyBudgetWidgetExtension.entitlements; sourceTree = "<group>"; };
-		0AB5FF0A2C247C2400499D30 /* EditExpense.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditExpense.swift; sourceTree = "<group>"; };
-		0AD291DB2C60F94F000836F9 /* ViewModelProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelProvider.swift; sourceTree = "<group>"; };
-		0AD291EB2C610D3B000836F9 /* NavigationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationState.swift; sourceTree = "<group>"; };
-		0AD723942C33E8220015ABE6 /* UIFontExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UIFontExtensions.swift; sourceTree = "<group>"; };
-		0AD723B72C3463630015ABE6 /* DailyBudgetWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DailyBudgetWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		0AD723B92C3463630015ABE6 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
-		0AD723BB2C3463630015ABE6 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
-		0AD723BE2C3463630015ABE6 /* DailyBudgetWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBudgetWidgetBundle.swift; sourceTree = "<group>"; };
-		0AD723C02C3463630015ABE6 /* AvailableTodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvailableTodayWidget.swift; sourceTree = "<group>"; };
-		0AD723C22C3463650015ABE6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		0AD723C42C3463650015ABE6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		0AE90CB92C416F0500AE921C /* BudgetEntity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetEntity.swift; sourceTree = "<group>"; };
-		0AE90CBB2C416FA700AE921C /* BudgetEntityQuery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetEntityQuery.swift; sourceTree = "<group>"; };
-		0AE90CBD2C41709C00AE921C /* SelectBudgetIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectBudgetIntent.swift; sourceTree = "<group>"; };
-		0AE90CBF2C4170D300AE921C /* BudgetEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetEntry.swift; sourceTree = "<group>"; };
-		0AE90CC12C41710100AE921C /* DailyBudgetWidgetTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyBudgetWidgetTimelineProvider.swift; sourceTree = "<group>"; };
-		0AE90CCB2C42B2C200AE921C /* AvailableAndSpentTodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvailableAndSpentTodayWidget.swift; sourceTree = "<group>"; };
-		0AED67AE2C2944F700E5E941 /* CurrentDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentDate.swift; sourceTree = "<group>"; };
-		0AFD72312C26AFF200FF89D7 /* BudgetModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetModelTests.swift; sourceTree = "<group>"; };
-		0AFD72332C26B9A600FF89D7 /* BudgetProgressInfoTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetProgressInfoTests.swift; sourceTree = "<group>"; };
-		0AFEFB602C258570004847AE /* EditBudget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditBudget.swift; sourceTree = "<group>"; };
-		0AFEFB622C258CBC004847AE /* BudgetModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetModel.swift; sourceTree = "<group>"; };
-		0AFEFB642C258D3E004847AE /* ExpenseModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseModel.swift; sourceTree = "<group>"; };
-		0AFEFB672C259C46004847AE /* OptionalExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OptionalExtensions.swift; sourceTree = "<group>"; };
-		0AFEFB692C25A5EE004847AE /* UnitProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnitProviding.swift; sourceTree = "<group>"; };
-		0AFEFB6B2C25D128004847AE /* ArrayExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrayExtensions.swift; sourceTree = "<group>"; };
-		0AFEFB6D2C26A424004847AE /* CalendarDate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDate.swift; sourceTree = "<group>"; };
-		0AFEFB6F2C26A4EC004847AE /* CalendarDateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDateTests.swift; sourceTree = "<group>"; };
-		0AFFEEE82C32A586000D810F /* AmountText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmountText.swift; sourceTree = "<group>"; };
-		9F121AB92EAA8C5F000096CB /* BudgetsList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetsList.swift; sourceTree = "<group>"; };
-/* End PBXFileReference section */
-
-/* Begin PBXFrameworksBuildPhase section */
-		0A7B108F2C24356D00474F10 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0A7B109F2C24356F00474F10 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0AD723B42C3463630015ABE6 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0AD723BC2C3463630015ABE6 /* SwiftUI.framework in Frameworks */,
-				0AD723BA2C3463630015ABE6 /* WidgetKit.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXFrameworksBuildPhase section */
-
-/* Begin PBXGroup section */
-		0A20A3DA2C243C9A0028E5C2 /* Extensions */ = {
-			isa = PBXGroup;
-			children = (
-				0AFEFB6B2C25D128004847AE /* ArrayExtensions.swift */,
-				0A3CABAF2C300DD300ECD1F1 /* ColorExtensions.swift */,
-				0A20A3DB2C243CAA0028E5C2 /* DateExtensions.swift */,
-				0AFEFB672C259C46004847AE /* OptionalExtensions.swift */,
-				0AD723942C33E8220015ABE6 /* UIFontExtensions.swift */,
-				0A7EFA942C3DA10600641E34 /* DoubleExtensions.swift */,
-			);
-			path = Extensions;
-			sourceTree = "<group>";
-		};
-		0A70641B2C4A655100D95DE7 /* Providers */ = {
-			isa = PBXGroup;
-			children = (
-				0A2F5EEC2C4EB86B008BB369 /* AppVersion.swift */,
-				0A2F5F012C4FC2F9008BB369 /* NotableUpdatePersistenceProvider.swift */,
-				0A70641E2C4A659F00D95DE7 /* SharedUserDefaults.swift */,
-				0A2F5EFD2C4FC269008BB369 /* WhatsNewController.swift */,
-				0A451D0C2C62619200583173 /* AppUrl.swift */,
-			);
-			path = Providers;
-			sourceTree = "<group>";
-		};
-		0A7B10892C24356D00474F10 = {
-			isa = PBXGroup;
-			children = (
-				0A9AE4EB2C4155C60093FAAE /* DailyBudgetWidgetExtension.entitlements */,
-				0A7B10942C24356D00474F10 /* DailyBudget */,
-				0A7B10A52C24356F00474F10 /* DailyBudgetTests */,
-				0AD723BD2C3463630015ABE6 /* DailyBudgetWidget */,
-				0AD723B82C3463630015ABE6 /* Frameworks */,
-				0A7B10932C24356D00474F10 /* Products */,
-			);
-			sourceTree = "<group>";
-		};
-		0A7B10932C24356D00474F10 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				0A7B10922C24356D00474F10 /* DailyBudget.app */,
-				0A7B10A22C24356F00474F10 /* DailyBudgetTests.xctest */,
-				0AD723B72C3463630015ABE6 /* DailyBudgetWidgetExtension.appex */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		0A7B10942C24356D00474F10 /* DailyBudget */ = {
-			isa = PBXGroup;
-			children = (
-				0A70641B2C4A655100D95DE7 /* Providers */,
-				0A7B10992C24356F00474F10 /* Assets.xcassets */,
-				0A3D31D22C2EC21000E17CB4 /* DailyBudget.entitlements */,
-				0A7B10952C24356D00474F10 /* DailyBudgetApp.swift */,
-				0A20A3DA2C243C9A0028E5C2 /* Extensions */,
-				0A7B10BF2C24376A00474F10 /* Features */,
-				0A3D31D32C2EC2AB00E17CB4 /* Info.plist */,
-				0A7B10C02C24377000474F10 /* Models */,
-				0A7B109B2C24356F00474F10 /* Preview Content */,
-				0A20B1242C2993CE00A26FBD /* Settings.bundle */,
-				0A3381372C32FF3B00FC378F /* BudgetSummaryViewModel.swift */,
-			);
-			path = DailyBudget;
-			sourceTree = "<group>";
-		};
-		0A7B109B2C24356F00474F10 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				0A7B109C2C24356F00474F10 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
-			sourceTree = "<group>";
-		};
-		0A7B10A52C24356F00474F10 /* DailyBudgetTests */ = {
-			isa = PBXGroup;
-			children = (
-				0AFD72312C26AFF200FF89D7 /* BudgetModelTests.swift */,
-				0AFD72332C26B9A600FF89D7 /* BudgetProgressInfoTests.swift */,
-				0AFEFB6F2C26A4EC004847AE /* CalendarDateTests.swift */,
-				0A3CABB12C31700900ECD1F1 /* UnitProvidingTests.swift */,
-				0A2F5EE82C4EADA5008BB369 /* AppVersionTests.swift */,
-				0A2F5EEA2C4EB34F008BB369 /* DoubleExtensionsTests.swift */,
-				0A2F5EFB2C4FB5C1008BB369 /* WhatsNewControllerTests.swift */,
-				0A4621EC2C64AB5F00E4AD97 /* AppUrlTests.swift */,
-			);
-			path = DailyBudgetTests;
-			sourceTree = "<group>";
-		};
-		0A7B10BF2C24376A00474F10 /* Features */ = {
-			isa = PBXGroup;
-			children = (
-				0AFFEEE82C32A586000D810F /* AmountText.swift */,
-				0A2F5EEE2C4EE202008BB369 /* AppInfo.swift */,
-				0A20A3D62C243A780028E5C2 /* BudgetListItem.swift */,
-				9F121AB92EAA8C5F000096CB /* BudgetsList.swift */,
-				0AFEFB602C258570004847AE /* EditBudget.swift */,
-				0AB5FF0A2C247C2400499D30 /* EditExpense.swift */,
-				0A20A3E52C2471290028E5C2 /* ExpenseListItem.swift */,
-				0A7B10C52C24390600474F10 /* Home.swift */,
-				0AD291EB2C610D3B000836F9 /* NavigationState.swift */,
-				0A3CABB32C31BE7400ECD1F1 /* ViewBudget.swift */,
-				0A20B1222C29731D00A26FBD /* ViewExpenses.swift */,
-				0A5946DE2C4555F000724E32 /* WhatsNew.swift */,
-			);
-			path = Features;
-			sourceTree = "<group>";
-		};
-		0A7B10C02C24377000474F10 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				0AFEFB622C258CBC004847AE /* BudgetModel.swift */,
-				0A20A3D82C243AB20028E5C2 /* BudgetProgressInfo.swift */,
-				0AFEFB6D2C26A424004847AE /* CalendarDate.swift */,
-				0AED67AE2C2944F700E5E941 /* CurrentDate.swift */,
-				0AFEFB642C258D3E004847AE /* ExpenseModel.swift */,
-				0AFEFB692C25A5EE004847AE /* UnitProviding.swift */,
-				0A2F5EFF2C4FC297008BB369 /* NotableUpdate.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		0AD291DA2C60F93D000836F9 /* Widgets */ = {
-			isa = PBXGroup;
-			children = (
-				0AE90CCB2C42B2C200AE921C /* AvailableAndSpentTodayWidget.swift */,
-				0A2F5EF82C4FA20A008BB369 /* AvailableAndSpentTodayWidgetView.swift */,
-				0AD723C02C3463630015ABE6 /* AvailableTodayWidget.swift */,
-				0A2F5EF52C4FA19F008BB369 /* AvailableTodayWidgetView.swift */,
-				0A3A16642C60AAD800B2068B /* SpentTodayWidget.swift */,
-				0A3A16622C5FDD9700B2068B /* SpentTodayWidgetView.swift */,
-				0AD291DB2C60F94F000836F9 /* ViewModelProvider.swift */,
-			);
-			path = Widgets;
-			sourceTree = "<group>";
-		};
-		0AD723B82C3463630015ABE6 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				0AD723B92C3463630015ABE6 /* WidgetKit.framework */,
-				0AD723BB2C3463630015ABE6 /* SwiftUI.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		0AD723BD2C3463630015ABE6 /* DailyBudgetWidget */ = {
-			isa = PBXGroup;
-			children = (
-				0AD723C22C3463650015ABE6 /* Assets.xcassets */,
-				0AE90CB92C416F0500AE921C /* BudgetEntity.swift */,
-				0AE90CBB2C416FA700AE921C /* BudgetEntityQuery.swift */,
-				0AE90CBF2C4170D300AE921C /* BudgetEntry.swift */,
-				0AD723BE2C3463630015ABE6 /* DailyBudgetWidgetBundle.swift */,
-				0AE90CC12C41710100AE921C /* DailyBudgetWidgetTimelineProvider.swift */,
-				0AD723C42C3463650015ABE6 /* Info.plist */,
-				0AE90CBD2C41709C00AE921C /* SelectBudgetIntent.swift */,
-				0AD291DA2C60F93D000836F9 /* Widgets */,
-			);
-			path = DailyBudgetWidget;
-			sourceTree = "<group>";
-		};
-/* End PBXGroup section */
-
-/* Begin PBXNativeTarget section */
-		0A7B10912C24356D00474F10 /* DailyBudget */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 0A7B10B62C24357000474F10 /* Build configuration list for PBXNativeTarget "DailyBudget" */;
-			buildPhases = (
-				0A7B108E2C24356D00474F10 /* Sources */,
-				0A7B108F2C24356D00474F10 /* Frameworks */,
-				0A7B10902C24356D00474F10 /* Resources */,
-				0AD723C82C3463650015ABE6 /* Embed Foundation Extensions */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				0AD723C62C3463650015ABE6 /* PBXTargetDependency */,
-			);
-			name = DailyBudget;
-			productName = DailyBudget;
-			productReference = 0A7B10922C24356D00474F10 /* DailyBudget.app */;
-			productType = "com.apple.product-type.application";
-		};
-		0A7B10A12C24356F00474F10 /* DailyBudgetTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 0A7B10B92C24357000474F10 /* Build configuration list for PBXNativeTarget "DailyBudgetTests" */;
-			buildPhases = (
-				0A7B109E2C24356F00474F10 /* Sources */,
-				0A7B109F2C24356F00474F10 /* Frameworks */,
-				0A7B10A02C24356F00474F10 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				0A7B10A42C24356F00474F10 /* PBXTargetDependency */,
-			);
-			name = DailyBudgetTests;
-			productName = DailyBudgetTests;
-			productReference = 0A7B10A22C24356F00474F10 /* DailyBudgetTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		0AD723B62C3463630015ABE6 /* DailyBudgetWidgetExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 0AD723CB2C3463650015ABE6 /* Build configuration list for PBXNativeTarget "DailyBudgetWidgetExtension" */;
-			buildPhases = (
-				0AD723B32C3463630015ABE6 /* Sources */,
-				0AD723B42C3463630015ABE6 /* Frameworks */,
-				0AD723B52C3463630015ABE6 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = DailyBudgetWidgetExtension;
-			productName = DailyBudgetWidgetExtension;
-			productReference = 0AD723B72C3463630015ABE6 /* DailyBudgetWidgetExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-/* End PBXNativeTarget section */
-
-/* Begin PBXProject section */
-		0A7B108A2C24356D00474F10 /* Project object */ = {
-			isa = PBXProject;
-			attributes = {
-				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1520;
-				LastUpgradeCheck = 1520;
-				TargetAttributes = {
-					0A7B10912C24356D00474F10 = {
-						CreatedOnToolsVersion = 15.2;
-					};
-					0A7B10A12C24356F00474F10 = {
-						CreatedOnToolsVersion = 15.2;
-						LastSwiftMigration = 1520;
-						TestTargetID = 0A7B10912C24356D00474F10;
-					};
-					0AD723B62C3463630015ABE6 = {
-						CreatedOnToolsVersion = 15.2;
-					};
-				};
-			};
-			buildConfigurationList = 0A7B108D2C24356D00474F10 /* Build configuration list for PBXProject "DailyBudget" */;
-			compatibilityVersion = "Xcode 14.0";
-			developmentRegion = en;
-			hasScannedForEncodings = 0;
-			knownRegions = (
-				en,
-				Base,
-			);
-			mainGroup = 0A7B10892C24356D00474F10;
-			productRefGroup = 0A7B10932C24356D00474F10 /* Products */;
-			projectDirPath = "";
-			projectRoot = "";
-			targets = (
-				0A7B10912C24356D00474F10 /* DailyBudget */,
-				0A7B10A12C24356F00474F10 /* DailyBudgetTests */,
-				0AD723B62C3463630015ABE6 /* DailyBudgetWidgetExtension */,
-			);
-		};
-/* End PBXProject section */
-
-/* Begin PBXResourcesBuildPhase section */
-		0A7B10902C24356D00474F10 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0A7B109D2C24356F00474F10 /* Preview Assets.xcassets in Resources */,
-				0A20B1252C2993CE00A26FBD /* Settings.bundle in Resources */,
-				0A7B109A2C24356F00474F10 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0A7B10A02C24356F00474F10 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0AD723B52C3463630015ABE6 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0AD723C32C3463650015ABE6 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXResourcesBuildPhase section */
-
-/* Begin PBXSourcesBuildPhase section */
-		0A7B108E2C24356D00474F10 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0AFFEEE92C32A586000D810F /* AmountText.swift in Sources */,
-				0A20A3D92C243AB20028E5C2 /* BudgetProgressInfo.swift in Sources */,
-				0A20B1232C29731D00A26FBD /* ViewExpenses.swift in Sources */,
-				0A451D0D2C62619200583173 /* AppUrl.swift in Sources */,
-				0AD723952C33E8220015ABE6 /* UIFontExtensions.swift in Sources */,
-				0A3381382C32FF3B00FC378F /* BudgetSummaryViewModel.swift in Sources */,
-				0A7B10C62C24390600474F10 /* Home.swift in Sources */,
-				0AB5FF0B2C247C2400499D30 /* EditExpense.swift in Sources */,
-				0A2F5F022C4FC2F9008BB369 /* NotableUpdatePersistenceProvider.swift in Sources */,
-				0A2F5EEF2C4EE202008BB369 /* AppInfo.swift in Sources */,
-				0A3CABB02C300DD300ECD1F1 /* ColorExtensions.swift in Sources */,
-				0A20A3D72C243A780028E5C2 /* BudgetListItem.swift in Sources */,
-				9F121ABA2EAA8C61000096CB /* BudgetsList.swift in Sources */,
-				0AD291EA2C60FA34000836F9 /* ViewModelProvider.swift in Sources */,
-				0A20A3DC2C243CAA0028E5C2 /* DateExtensions.swift in Sources */,
-				0A7EFA952C3DA10600641E34 /* DoubleExtensions.swift in Sources */,
-				0AFEFB652C258D3E004847AE /* ExpenseModel.swift in Sources */,
-				0A2F5EF42C4F9A00008BB369 /* BudgetEntry.swift in Sources */,
-				0AFEFB6E2C26A424004847AE /* CalendarDate.swift in Sources */,
-				0AFEFB682C259C46004847AE /* OptionalExtensions.swift in Sources */,
-				0A5946DF2C4555F000724E32 /* WhatsNew.swift in Sources */,
-				0AFEFB612C258570004847AE /* EditBudget.swift in Sources */,
-				0AD291EC2C610D3B000836F9 /* NavigationState.swift in Sources */,
-				0AD291E02C60F968000836F9 /* AvailableTodayWidgetView.swift in Sources */,
-				0AFEFB6C2C25D128004847AE /* ArrayExtensions.swift in Sources */,
-				0AD291E22C60F975000836F9 /* SpentTodayWidgetView.swift in Sources */,
-				0A2F5F002C4FC297008BB369 /* NotableUpdate.swift in Sources */,
-				0A2F5EED2C4EB86B008BB369 /* AppVersion.swift in Sources */,
-				0AFEFB6A2C25A5EE004847AE /* UnitProviding.swift in Sources */,
-				0AFEFB632C258CBC004847AE /* BudgetModel.swift in Sources */,
-				0A3CABB42C31BE7400ECD1F1 /* ViewBudget.swift in Sources */,
-				0AED67AF2C2944F700E5E941 /* CurrentDate.swift in Sources */,
-				0A7B10962C24356D00474F10 /* DailyBudgetApp.swift in Sources */,
-				0A20A3E62C2471290028E5C2 /* ExpenseListItem.swift in Sources */,
-				0A2F5EFE2C4FC269008BB369 /* WhatsNewController.swift in Sources */,
-				0A70641F2C4A659F00D95DE7 /* SharedUserDefaults.swift in Sources */,
-				0AD291DD2C60F960000836F9 /* AvailableAndSpentTodayWidgetView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0A7B109E2C24356F00474F10 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0AFD72322C26AFF200FF89D7 /* BudgetModelTests.swift in Sources */,
-				0AFD72342C26B9A600FF89D7 /* BudgetProgressInfoTests.swift in Sources */,
-				0A2F5EEB2C4EB34F008BB369 /* DoubleExtensionsTests.swift in Sources */,
-				0A4621ED2C64AB5F00E4AD97 /* AppUrlTests.swift in Sources */,
-				0AFEFB702C26A4EC004847AE /* CalendarDateTests.swift in Sources */,
-				0A3CABB22C31700900ECD1F1 /* UnitProvidingTests.swift in Sources */,
-				0A2F5EFC2C4FB5C1008BB369 /* WhatsNewControllerTests.swift in Sources */,
-				0A2F5EE92C4EADA5008BB369 /* AppVersionTests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		0AD723B32C3463630015ABE6 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0AE90CC72C41714700AE921C /* DailyBudgetWidgetTimelineProvider.swift in Sources */,
-				0A9AE4F12C4156420093FAAE /* UnitProviding.swift in Sources */,
-				0A9AE4F02C4156360093FAAE /* DateExtensions.swift in Sources */,
-				0A451D0E2C6264FF00583173 /* AppUrl.swift in Sources */,
-				0AD291E52C60F9BE000836F9 /* SpentTodayWidget.swift in Sources */,
-				0A9AE4EC2C4155F00093FAAE /* BudgetModel.swift in Sources */,
-				0AE90CCE2C42B3C400AE921C /* ColorExtensions.swift in Sources */,
-				0AE90CC42C41713500AE921C /* BudgetEntityQuery.swift in Sources */,
-				0AE90CC92C41924C00AE921C /* DoubleExtensions.swift in Sources */,
-				0A9AE4EE2C41560C0093FAAE /* CalendarDate.swift in Sources */,
-				0A9AE4EF2C4156130093FAAE /* BudgetProgressInfo.swift in Sources */,
-				0AD291E82C60F9DB000836F9 /* AvailableAndSpentTodayWidget.swift in Sources */,
-				0A9AE4ED2C4155FC0093FAAE /* ExpenseModel.swift in Sources */,
-				0AE90CCA2C4192F900AE921C /* AmountText.swift in Sources */,
-				0AE90CCD2C42B3B500AE921C /* BudgetSummaryViewModel.swift in Sources */,
-				0AE90CC32C41712700AE921C /* BudgetEntity.swift in Sources */,
-				0AD291E92C60FA21000836F9 /* ViewModelProvider.swift in Sources */,
-				0AD291E72C60F9D8000836F9 /* AvailableAndSpentTodayWidgetView.swift in Sources */,
-				0A4621EE2C64AE0A00E4AD97 /* OptionalExtensions.swift in Sources */,
-				0AE90CC62C41714400AE921C /* BudgetEntry.swift in Sources */,
-				0AD291E62C60F9CA000836F9 /* SpentTodayWidgetView.swift in Sources */,
-				0AD291E32C60F9A9000836F9 /* AvailableTodayWidget.swift in Sources */,
-				0AE90CC52C41714000AE921C /* SelectBudgetIntent.swift in Sources */,
-				0AD291E42C60F9B5000836F9 /* AvailableTodayWidgetView.swift in Sources */,
-				0AD723BF2C3463630015ABE6 /* DailyBudgetWidgetBundle.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-/* End PBXSourcesBuildPhase section */
-
-/* Begin PBXTargetDependency section */
-		0A7B10A42C24356F00474F10 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 0A7B10912C24356D00474F10 /* DailyBudget */;
-			targetProxy = 0A7B10A32C24356F00474F10 /* PBXContainerItemProxy */;
-		};
-		0AD723C62C3463650015ABE6 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 0AD723B62C3463630015ABE6 /* DailyBudgetWidgetExtension */;
-			targetProxy = 0AD723C52C3463650015ABE6 /* PBXContainerItemProxy */;
-		};
-/* End PBXTargetDependency section */
-
-/* Begin XCBuildConfiguration section */
-		0A7B10B42C24357000474F10 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 0;
-				DEBUG_INFORMATION_FORMAT = dwarf;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"DEBUG=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.4;
-				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
-				MTL_FAST_MATH = YES;
-				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Debug;
-		};
-		0A7B10B52C24357000474F10 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 0;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu17;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MARKETING_VERSION = 1.4;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				SDKROOT = iphoneos;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Release;
-		};
-		0A7B10B72C24357000474F10 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_URL_SCHEME = "";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = DailyBudget/DailyBudget.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"DailyBudget/Preview Content\"";
-				DEVELOPMENT_TEAM = 7YC4M6VD27;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DailyBudget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Daily Budget";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.6;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.phlippieb.DailyBudgetApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		0A7B10B82C24357000474F10 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				APP_URL_SCHEME = "";
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = DailyBudget/DailyBudget.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"DailyBudget/Preview Content\"";
-				DEVELOPMENT_TEAM = 7YC4M6VD27;
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DailyBudget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Daily Budget";
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				MARKETING_VERSION = 1.6;
-				PRODUCT_BUNDLE_IDENTIFIER = dev.phlippieb.DailyBudgetApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		0A7B10BA2C24357000474F10 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "";
-				DEVELOPMENT_TEAM = W5W94B876N;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
-				PRODUCT_BUNDLE_IDENTIFIER = za.co.retrorabbit.DailyBudgetTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyBudget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBudget";
-			};
-			name = Debug;
-		};
-		0A7B10BB2C24357000474F10 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = "";
-				DEVELOPMENT_TEAM = W5W94B876N;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
-				PRODUCT_BUNDLE_IDENTIFIER = za.co.retrorabbit.DailyBudgetTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DailyBudget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBudget";
-			};
-			name = Release;
-		};
-		0AD723C92C3463650015ABE6 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = DailyBudgetWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 7YC4M6VD27;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DailyBudgetWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = DailyBudgetWidget;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.phlippieb.DailyBudgetApp.DailyBudgetWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		0AD723CA2C3463650015ABE6 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = DailyBudgetWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 7YC4M6VD27;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DailyBudgetWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = DailyBudgetWidget;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.phlippieb.DailyBudgetApp.DailyBudgetWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-/* End XCBuildConfiguration section */
-
-/* Begin XCConfigurationList section */
-		0A7B108D2C24356D00474F10 /* Build configuration list for PBXProject "DailyBudget" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				0A7B10B42C24357000474F10 /* Debug */,
-				0A7B10B52C24357000474F10 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		0A7B10B62C24357000474F10 /* Build configuration list for PBXNativeTarget "DailyBudget" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				0A7B10B72C24357000474F10 /* Debug */,
-				0A7B10B82C24357000474F10 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		0A7B10B92C24357000474F10 /* Build configuration list for PBXNativeTarget "DailyBudgetTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				0A7B10BA2C24357000474F10 /* Debug */,
-				0A7B10BB2C24357000474F10 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		0AD723CB2C3463650015ABE6 /* Build configuration list for PBXNativeTarget "DailyBudgetWidgetExtension" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				0AD723C92C3463650015ABE6 /* Debug */,
-				0AD723CA2C3463650015ABE6 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-/* End XCConfigurationList section */
-	};
-	rootObject = 0A7B108A2C24356D00474F10 /* Project object */;
-}
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>archiveVersion</key>
+	<string>1</string>
+	<key>classes</key>
+	<dict/>
+	<key>objectVersion</key>
+	<string>56</string>
+	<key>objects</key>
+	<dict>
+		<key>0A20A3D62C243A780028E5C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetListItem.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20A3D72C243A780028E5C2</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3D62C243A780028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A20A3D82C243AB20028E5C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetProgressInfo.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20A3D92C243AB20028E5C2</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3D82C243AB20028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A20A3DA2C243C9A0028E5C2</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AFEFB6B2C25D128004847AE</string>
+				<string>0A3CABAF2C300DD300ECD1F1</string>
+				<string>0A20A3DB2C243CAA0028E5C2</string>
+				<string>0AFEFB672C259C46004847AE</string>
+				<string>0AD723942C33E8220015ABE6</string>
+				<string>0A7EFA942C3DA10600641E34</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Extensions</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20A3DB2C243CAA0028E5C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DateExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20A3DC2C243CAA0028E5C2</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3DB2C243CAA0028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A20A3E52C2471290028E5C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ExpenseListItem.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20A3E62C2471290028E5C2</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3E52C2471290028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A20B1222C29731D00A26FBD</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ViewExpenses.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20B1232C29731D00A26FBD</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20B1222C29731D00A26FBD</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A20B1242C2993CE00A26FBD</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>wrapper.plug-in</string>
+			<key>path</key>
+			<string>Settings.bundle</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A20B1252C2993CE00A26FBD</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20B1242C2993CE00A26FBD</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EE82C4EADA5008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AppVersionTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EE92C4EADA5008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EE82C4EADA5008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EEA2C4EB34F008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DoubleExtensionsTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EEB2C4EB34F008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EEA2C4EB34F008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EEC2C4EB86B008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AppVersion.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EED2C4EB86B008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EEC2C4EB86B008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EEE2C4EE202008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AppInfo.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EEF2C4EE202008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EEE2C4EE202008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EF42C4F9A00008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CBF2C4170D300AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EF52C4FA19F008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AvailableTodayWidgetView.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EF82C4FA20A008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AvailableAndSpentTodayWidgetView.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EFB2C4FB5C1008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>WhatsNewControllerTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EFC2C4FB5C1008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EFB2C4FB5C1008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EFD2C4FC269008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>WhatsNewController.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5EFE2C4FC269008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EFD2C4FC269008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5EFF2C4FC297008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>NotableUpdate.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5F002C4FC297008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EFF2C4FC297008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A2F5F012C4FC2F9008BB369</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>NotableUpdatePersistenceProvider.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A2F5F022C4FC2F9008BB369</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5F012C4FC2F9008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A3381372C32FF3B00FC378F</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetSummaryViewModel.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3381382C32FF3B00FC378F</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3381372C32FF3B00FC378F</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A3A16622C5FDD9700B2068B</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>SpentTodayWidgetView.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3A16642C60AAD800B2068B</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>SpentTodayWidget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3CABAF2C300DD300ECD1F1</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ColorExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3CABB02C300DD300ECD1F1</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3CABAF2C300DD300ECD1F1</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A3CABB12C31700900ECD1F1</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>UnitProvidingTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3CABB22C31700900ECD1F1</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3CABB12C31700900ECD1F1</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A3CABB32C31BE7400ECD1F1</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ViewBudget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3CABB42C31BE7400ECD1F1</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3CABB32C31BE7400ECD1F1</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A3D31D22C2EC21000E17CB4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.entitlements</string>
+			<key>path</key>
+			<string>DailyBudget.entitlements</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A3D31D32C2EC2AB00E17CB4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist</string>
+			<key>path</key>
+			<string>Info.plist</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A451D0C2C62619200583173</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AppUrl.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A451D0D2C62619200583173</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A451D0C2C62619200583173</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A451D0E2C6264FF00583173</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A451D0C2C62619200583173</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A4621EC2C64AB5F00E4AD97</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AppUrlTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A4621ED2C64AB5F00E4AD97</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A4621EC2C64AB5F00E4AD97</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A4621EE2C64AE0A00E4AD97</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB672C259C46004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A5946DE2C4555F000724E32</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>WhatsNew.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A5946DF2C4555F000724E32</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A5946DE2C4555F000724E32</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A70641B2C4A655100D95DE7</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0A2F5EEC2C4EB86B008BB369</string>
+				<string>0A2F5F012C4FC2F9008BB369</string>
+				<string>0A70641E2C4A659F00D95DE7</string>
+				<string>0A2F5EFD2C4FC269008BB369</string>
+				<string>0A451D0C2C62619200583173</string>
+				<string>6F7A5AE36B494D90AC5C6546</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Providers</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A70641E2C4A659F00D95DE7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>SharedUserDefaults.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A70641F2C4A659F00D95DE7</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A70641E2C4A659F00D95DE7</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A7B10892C24356D00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0A9AE4EB2C4155C60093FAAE</string>
+				<string>0A7B10942C24356D00474F10</string>
+				<string>0A7B10A52C24356F00474F10</string>
+				<string>0AD723BD2C3463630015ABE6</string>
+				<string>0AD723B82C3463630015ABE6</string>
+				<string>0A7B10932C24356D00474F10</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B108A2C24356D00474F10</key>
+		<dict>
+			<key>attributes</key>
+			<dict>
+				<key>BuildIndependentTargetsInParallel</key>
+				<string>1</string>
+				<key>LastSwiftUpdateCheck</key>
+				<string>1520</string>
+				<key>LastUpgradeCheck</key>
+				<string>1520</string>
+				<key>TargetAttributes</key>
+				<dict>
+					<key>0A7B10912C24356D00474F10</key>
+					<dict>
+						<key>CreatedOnToolsVersion</key>
+						<string>15.2</string>
+					</dict>
+					<key>0A7B10A12C24356F00474F10</key>
+					<dict>
+						<key>CreatedOnToolsVersion</key>
+						<string>15.2</string>
+						<key>LastSwiftMigration</key>
+						<string>1520</string>
+						<key>TestTargetID</key>
+						<string>0A7B10912C24356D00474F10</string>
+					</dict>
+					<key>0AD723B62C3463630015ABE6</key>
+					<dict>
+						<key>CreatedOnToolsVersion</key>
+						<string>15.2</string>
+					</dict>
+				</dict>
+			</dict>
+			<key>buildConfigurationList</key>
+			<string>0A7B108D2C24356D00474F10</string>
+			<key>compatibilityVersion</key>
+			<string>Xcode 14.0</string>
+			<key>developmentRegion</key>
+			<string>en</string>
+			<key>hasScannedForEncodings</key>
+			<string>0</string>
+			<key>isa</key>
+			<string>PBXProject</string>
+			<key>knownRegions</key>
+			<array>
+				<string>en</string>
+				<string>Base</string>
+			</array>
+			<key>mainGroup</key>
+			<string>0A7B10892C24356D00474F10</string>
+			<key>productRefGroup</key>
+			<string>0A7B10932C24356D00474F10</string>
+			<key>projectDirPath</key>
+			<string></string>
+			<key>projectRoot</key>
+			<string></string>
+			<key>targets</key>
+			<array>
+				<string>0A7B10912C24356D00474F10</string>
+				<string>0A7B10A12C24356F00474F10</string>
+				<string>0AD723B62C3463630015ABE6</string>
+			</array>
+		</dict>
+		<key>0A7B108D2C24356D00474F10</key>
+		<dict>
+			<key>buildConfigurations</key>
+			<array>
+				<string>0A7B10B42C24357000474F10</string>
+				<string>0A7B10B52C24357000474F10</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<string>0</string>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
+		</dict>
+		<key>0A7B108E2C24356D00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0AFFEEE92C32A586000D810F</string>
+				<string>0A20A3D92C243AB20028E5C2</string>
+				<string>0A20B1232C29731D00A26FBD</string>
+				<string>0A451D0D2C62619200583173</string>
+				<string>0AD723952C33E8220015ABE6</string>
+				<string>0A3381382C32FF3B00FC378F</string>
+				<string>0A7B10C62C24390600474F10</string>
+				<string>0AB5FF0B2C247C2400499D30</string>
+				<string>0A2F5F022C4FC2F9008BB369</string>
+				<string>0A2F5EEF2C4EE202008BB369</string>
+				<string>0A3CABB02C300DD300ECD1F1</string>
+				<string>0A20A3D72C243A780028E5C2</string>
+				<string>9F121ABA2EAA8C61000096CB</string>
+				<string>0AD291EA2C60FA34000836F9</string>
+				<string>0A20A3DC2C243CAA0028E5C2</string>
+				<string>0A7EFA952C3DA10600641E34</string>
+				<string>0AFEFB652C258D3E004847AE</string>
+				<string>0A2F5EF42C4F9A00008BB369</string>
+				<string>0AFEFB6E2C26A424004847AE</string>
+				<string>0AFEFB682C259C46004847AE</string>
+				<string>0A5946DF2C4555F000724E32</string>
+				<string>0AFEFB612C258570004847AE</string>
+				<string>0AD291EC2C610D3B000836F9</string>
+				<string>0AD291E02C60F968000836F9</string>
+				<string>0AFEFB6C2C25D128004847AE</string>
+				<string>0AD291E22C60F975000836F9</string>
+				<string>0A2F5F002C4FC297008BB369</string>
+				<string>0A2F5EED2C4EB86B008BB369</string>
+				<string>0AFEFB6A2C25A5EE004847AE</string>
+				<string>0AFEFB632C258CBC004847AE</string>
+				<string>0A3CABB42C31BE7400ECD1F1</string>
+				<string>0AED67AF2C2944F700E5E941</string>
+				<string>0A7B10962C24356D00474F10</string>
+				<string>0A20A3E62C2471290028E5C2</string>
+				<string>0A2F5EFE2C4FC269008BB369</string>
+				<string>0A70641F2C4A659F00D95DE7</string>
+				<string>0AD291DD2C60F960000836F9</string>
+				<string>41DD3936AFB94A5FA8C50514</string>
+				<string>20F986E592194FE7A9647EFD</string>
+				<string>FAFCC726E3CB4B129C4AD75F</string>
+			</array>
+			<key>isa</key>
+			<string>PBXSourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B108F2C24356D00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXFrameworksBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B10902C24356D00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0A7B109D2C24356F00474F10</string>
+				<string>0A20B1252C2993CE00A26FBD</string>
+				<string>0A7B109A2C24356F00474F10</string>
+			</array>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B10912C24356D00474F10</key>
+		<dict>
+			<key>buildConfigurationList</key>
+			<string>0A7B10B62C24357000474F10</string>
+			<key>buildPhases</key>
+			<array>
+				<string>0A7B108E2C24356D00474F10</string>
+				<string>0A7B108F2C24356D00474F10</string>
+				<string>0A7B10902C24356D00474F10</string>
+				<string>0AD723C82C3463650015ABE6</string>
+			</array>
+			<key>buildRules</key>
+			<array/>
+			<key>dependencies</key>
+			<array>
+				<string>0AD723C62C3463650015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXNativeTarget</string>
+			<key>name</key>
+			<string>DailyBudget</string>
+			<key>productName</key>
+			<string>DailyBudget</string>
+			<key>productReference</key>
+			<string>0A7B10922C24356D00474F10</string>
+			<key>productType</key>
+			<string>com.apple.product-type.application</string>
+		</dict>
+		<key>0A7B10922C24356D00474F10</key>
+		<dict>
+			<key>explicitFileType</key>
+			<string>wrapper.application</string>
+			<key>includeInIndex</key>
+			<string>0</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>DailyBudget.app</string>
+			<key>sourceTree</key>
+			<string>BUILT_PRODUCTS_DIR</string>
+		</dict>
+		<key>0A7B10932C24356D00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0A7B10922C24356D00474F10</string>
+				<string>0A7B10A22C24356F00474F10</string>
+				<string>0AD723B72C3463630015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>name</key>
+			<string>Products</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10942C24356D00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0A70641B2C4A655100D95DE7</string>
+				<string>0A7B10992C24356F00474F10</string>
+				<string>0A3D31D22C2EC21000E17CB4</string>
+				<string>0A7B10952C24356D00474F10</string>
+				<string>0A20A3DA2C243C9A0028E5C2</string>
+				<string>0A7B10BF2C24376A00474F10</string>
+				<string>0A3D31D32C2EC2AB00E17CB4</string>
+				<string>0A7B10C02C24377000474F10</string>
+				<string>0A7B109B2C24356F00474F10</string>
+				<string>0A20B1242C2993CE00A26FBD</string>
+				<string>0A3381372C32FF3B00FC378F</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>DailyBudget</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10952C24356D00474F10</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DailyBudgetApp.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10962C24356D00474F10</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7B10952C24356D00474F10</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A7B10992C24356F00474F10</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>folder.assetcatalog</string>
+			<key>path</key>
+			<string>Assets.xcassets</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B109A2C24356F00474F10</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7B10992C24356F00474F10</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A7B109B2C24356F00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0A7B109C2C24356F00474F10</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Preview Content</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B109C2C24356F00474F10</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>folder.assetcatalog</string>
+			<key>path</key>
+			<string>Preview Assets.xcassets</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B109D2C24356F00474F10</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7B109C2C24356F00474F10</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A7B109E2C24356F00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0AFD72322C26AFF200FF89D7</string>
+				<string>0AFD72342C26B9A600FF89D7</string>
+				<string>0A2F5EEB2C4EB34F008BB369</string>
+				<string>0A4621ED2C64AB5F00E4AD97</string>
+				<string>0AFEFB702C26A4EC004847AE</string>
+				<string>0A3CABB22C31700900ECD1F1</string>
+				<string>0A2F5EFC2C4FB5C1008BB369</string>
+				<string>0A2F5EE92C4EADA5008BB369</string>
+			</array>
+			<key>isa</key>
+			<string>PBXSourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B109F2C24356F00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXFrameworksBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B10A02C24356F00474F10</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0A7B10A12C24356F00474F10</key>
+		<dict>
+			<key>buildConfigurationList</key>
+			<string>0A7B10B92C24357000474F10</string>
+			<key>buildPhases</key>
+			<array>
+				<string>0A7B109E2C24356F00474F10</string>
+				<string>0A7B109F2C24356F00474F10</string>
+				<string>0A7B10A02C24356F00474F10</string>
+			</array>
+			<key>buildRules</key>
+			<array/>
+			<key>dependencies</key>
+			<array>
+				<string>0A7B10A42C24356F00474F10</string>
+			</array>
+			<key>isa</key>
+			<string>PBXNativeTarget</string>
+			<key>name</key>
+			<string>DailyBudgetTests</string>
+			<key>productName</key>
+			<string>DailyBudgetTests</string>
+			<key>productReference</key>
+			<string>0A7B10A22C24356F00474F10</string>
+			<key>productType</key>
+			<string>com.apple.product-type.bundle.unit-test</string>
+		</dict>
+		<key>0A7B10A22C24356F00474F10</key>
+		<dict>
+			<key>explicitFileType</key>
+			<string>wrapper.cfbundle</string>
+			<key>includeInIndex</key>
+			<string>0</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>DailyBudgetTests.xctest</string>
+			<key>sourceTree</key>
+			<string>BUILT_PRODUCTS_DIR</string>
+		</dict>
+		<key>0A7B10A32C24356F00474F10</key>
+		<dict>
+			<key>containerPortal</key>
+			<string>0A7B108A2C24356D00474F10</string>
+			<key>isa</key>
+			<string>PBXContainerItemProxy</string>
+			<key>proxyType</key>
+			<string>1</string>
+			<key>remoteGlobalIDString</key>
+			<string>0A7B10912C24356D00474F10</string>
+			<key>remoteInfo</key>
+			<string>DailyBudget</string>
+		</dict>
+		<key>0A7B10A42C24356F00474F10</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXTargetDependency</string>
+			<key>target</key>
+			<string>0A7B10912C24356D00474F10</string>
+			<key>targetProxy</key>
+			<string>0A7B10A32C24356F00474F10</string>
+		</dict>
+		<key>0A7B10A52C24356F00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AFD72312C26AFF200FF89D7</string>
+				<string>0AFD72332C26B9A600FF89D7</string>
+				<string>0AFEFB6F2C26A4EC004847AE</string>
+				<string>0A3CABB12C31700900ECD1F1</string>
+				<string>0A2F5EE82C4EADA5008BB369</string>
+				<string>0A2F5EEA2C4EB34F008BB369</string>
+				<string>0A2F5EFB2C4FB5C1008BB369</string>
+				<string>0A4621EC2C64AB5F00E4AD97</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>DailyBudgetTests</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10B42C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_SEARCH_USER_PATHS</key>
+				<string>NO</string>
+				<key>ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS</key>
+				<string>YES</string>
+				<key>CLANG_ANALYZER_NONNULL</key>
+				<string>YES</string>
+				<key>CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>CLANG_CXX_LANGUAGE_STANDARD</key>
+				<string>gnu++20</string>
+				<key>CLANG_ENABLE_MODULES</key>
+				<string>YES</string>
+				<key>CLANG_ENABLE_OBJC_ARC</key>
+				<string>YES</string>
+				<key>CLANG_ENABLE_OBJC_WEAK</key>
+				<string>YES</string>
+				<key>CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING</key>
+				<string>YES</string>
+				<key>CLANG_WARN_BOOL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_COMMA</key>
+				<string>YES</string>
+				<key>CLANG_WARN_CONSTANT_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_DIRECT_OBJC_ISA_USAGE</key>
+				<string>YES_ERROR</string>
+				<key>CLANG_WARN_DOCUMENTATION_COMMENTS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_EMPTY_BODY</key>
+				<string>YES</string>
+				<key>CLANG_WARN_ENUM_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_INFINITE_RECURSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_INT_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_NON_LITERAL_NULL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_LITERAL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_ROOT_CLASS</key>
+				<string>YES_ERROR</string>
+				<key>CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER</key>
+				<string>YES</string>
+				<key>CLANG_WARN_RANGE_LOOP_ANALYSIS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_STRICT_PROTOTYPES</key>
+				<string>YES</string>
+				<key>CLANG_WARN_SUSPICIOUS_MOVE</key>
+				<string>YES</string>
+				<key>CLANG_WARN_UNGUARDED_AVAILABILITY</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>CLANG_WARN_UNREACHABLE_CODE</key>
+				<string>YES</string>
+				<key>CLANG_WARN__DUPLICATE_METHOD_MATCH</key>
+				<string>YES</string>
+				<key>COPY_PHASE_STRIP</key>
+				<string>NO</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>0</string>
+				<key>DEBUG_INFORMATION_FORMAT</key>
+				<string>dwarf</string>
+				<key>ENABLE_STRICT_OBJC_MSGSEND</key>
+				<string>YES</string>
+				<key>ENABLE_TESTABILITY</key>
+				<string>YES</string>
+				<key>ENABLE_USER_SCRIPT_SANDBOXING</key>
+				<string>YES</string>
+				<key>GCC_C_LANGUAGE_STANDARD</key>
+				<string>gnu17</string>
+				<key>GCC_DYNAMIC_NO_PIC</key>
+				<string>NO</string>
+				<key>GCC_NO_COMMON_BLOCKS</key>
+				<string>YES</string>
+				<key>GCC_OPTIMIZATION_LEVEL</key>
+				<string>0</string>
+				<key>GCC_PREPROCESSOR_DEFINITIONS</key>
+				<array>
+					<string>DEBUG=1</string>
+					<string>$(inherited)</string>
+				</array>
+				<key>GCC_WARN_64_TO_32_BIT_CONVERSION</key>
+				<string>YES</string>
+				<key>GCC_WARN_ABOUT_RETURN_TYPE</key>
+				<string>YES_ERROR</string>
+				<key>GCC_WARN_UNDECLARED_SELECTOR</key>
+				<string>YES</string>
+				<key>GCC_WARN_UNINITIALIZED_AUTOS</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>GCC_WARN_UNUSED_FUNCTION</key>
+				<string>YES</string>
+				<key>GCC_WARN_UNUSED_VARIABLE</key>
+				<string>YES</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.0</string>
+				<key>LOCALIZATION_PREFERS_STRING_CATALOGS</key>
+				<string>YES</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.4</string>
+				<key>MTL_ENABLE_DEBUG_INFO</key>
+				<string>INCLUDE_SOURCE</string>
+				<key>MTL_FAST_MATH</key>
+				<string>YES</string>
+				<key>ONLY_ACTIVE_ARCH</key>
+				<string>YES</string>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SWIFT_ACTIVE_COMPILATION_CONDITIONS</key>
+				<string>DEBUG $(inherited)</string>
+				<key>SWIFT_OPTIMIZATION_LEVEL</key>
+				<string>-Onone</string>
+				<key>VERSIONING_SYSTEM</key>
+				<string>apple-generic</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
+		<key>0A7B10B52C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_SEARCH_USER_PATHS</key>
+				<string>NO</string>
+				<key>ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS</key>
+				<string>YES</string>
+				<key>CLANG_ANALYZER_NONNULL</key>
+				<string>YES</string>
+				<key>CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>CLANG_CXX_LANGUAGE_STANDARD</key>
+				<string>gnu++20</string>
+				<key>CLANG_ENABLE_MODULES</key>
+				<string>YES</string>
+				<key>CLANG_ENABLE_OBJC_ARC</key>
+				<string>YES</string>
+				<key>CLANG_ENABLE_OBJC_WEAK</key>
+				<string>YES</string>
+				<key>CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING</key>
+				<string>YES</string>
+				<key>CLANG_WARN_BOOL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_COMMA</key>
+				<string>YES</string>
+				<key>CLANG_WARN_CONSTANT_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_DIRECT_OBJC_ISA_USAGE</key>
+				<string>YES_ERROR</string>
+				<key>CLANG_WARN_DOCUMENTATION_COMMENTS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_EMPTY_BODY</key>
+				<string>YES</string>
+				<key>CLANG_WARN_ENUM_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_INFINITE_RECURSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_INT_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_NON_LITERAL_NULL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_LITERAL_CONVERSION</key>
+				<string>YES</string>
+				<key>CLANG_WARN_OBJC_ROOT_CLASS</key>
+				<string>YES_ERROR</string>
+				<key>CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER</key>
+				<string>YES</string>
+				<key>CLANG_WARN_RANGE_LOOP_ANALYSIS</key>
+				<string>YES</string>
+				<key>CLANG_WARN_STRICT_PROTOTYPES</key>
+				<string>YES</string>
+				<key>CLANG_WARN_SUSPICIOUS_MOVE</key>
+				<string>YES</string>
+				<key>CLANG_WARN_UNGUARDED_AVAILABILITY</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>CLANG_WARN_UNREACHABLE_CODE</key>
+				<string>YES</string>
+				<key>CLANG_WARN__DUPLICATE_METHOD_MATCH</key>
+				<string>YES</string>
+				<key>COPY_PHASE_STRIP</key>
+				<string>NO</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string>0</string>
+				<key>DEBUG_INFORMATION_FORMAT</key>
+				<string>dwarf-with-dsym</string>
+				<key>ENABLE_NS_ASSERTIONS</key>
+				<string>NO</string>
+				<key>ENABLE_STRICT_OBJC_MSGSEND</key>
+				<string>YES</string>
+				<key>ENABLE_USER_SCRIPT_SANDBOXING</key>
+				<string>YES</string>
+				<key>GCC_C_LANGUAGE_STANDARD</key>
+				<string>gnu17</string>
+				<key>GCC_NO_COMMON_BLOCKS</key>
+				<string>YES</string>
+				<key>GCC_WARN_64_TO_32_BIT_CONVERSION</key>
+				<string>YES</string>
+				<key>GCC_WARN_ABOUT_RETURN_TYPE</key>
+				<string>YES_ERROR</string>
+				<key>GCC_WARN_UNDECLARED_SELECTOR</key>
+				<string>YES</string>
+				<key>GCC_WARN_UNINITIALIZED_AUTOS</key>
+				<string>YES_AGGRESSIVE</string>
+				<key>GCC_WARN_UNUSED_FUNCTION</key>
+				<string>YES</string>
+				<key>GCC_WARN_UNUSED_VARIABLE</key>
+				<string>YES</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.0</string>
+				<key>LOCALIZATION_PREFERS_STRING_CATALOGS</key>
+				<string>YES</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.4</string>
+				<key>MTL_ENABLE_DEBUG_INFO</key>
+				<string>NO</string>
+				<key>MTL_FAST_MATH</key>
+				<string>YES</string>
+				<key>SDKROOT</key>
+				<string>iphoneos</string>
+				<key>SWIFT_COMPILATION_MODE</key>
+				<string>wholemodule</string>
+				<key>VALIDATE_PRODUCT</key>
+				<string>YES</string>
+				<key>VERSIONING_SYSTEM</key>
+				<string>apple-generic</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Release</string>
+		</dict>
+		<key>0A7B10B62C24357000474F10</key>
+		<dict>
+			<key>buildConfigurations</key>
+			<array>
+				<string>0A7B10B72C24357000474F10</string>
+				<string>0A7B10B82C24357000474F10</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<string>0</string>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
+		</dict>
+		<key>0A7B10B72C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES</key>
+				<string>YES</string>
+				<key>APP_URL_SCHEME</key>
+				<string></string>
+				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
+				<string>AppIcon</string>
+				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
+				<string>AccentColor</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>DailyBudget/DailyBudget.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>DEVELOPMENT_ASSET_PATHS</key>
+				<string>"DailyBudget/Preview Content"</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>7YC4M6VD27</string>
+				<key>ENABLE_PREVIEWS</key>
+				<string>YES</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>DailyBudget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>Daily Budget</string>
+				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad</key>
+				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>
+				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone</key>
+				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>1.6</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.phlippieb.DailyBudgetApp</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
+		<key>0A7B10B82C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES</key>
+				<string>YES</string>
+				<key>APP_URL_SCHEME</key>
+				<string></string>
+				<key>ASSETCATALOG_COMPILER_APPICON_NAME</key>
+				<string>AppIcon</string>
+				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
+				<string>AccentColor</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>DailyBudget/DailyBudget.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>DEVELOPMENT_ASSET_PATHS</key>
+				<string>"DailyBudget/Preview Content"</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>7YC4M6VD27</string>
+				<key>ENABLE_PREVIEWS</key>
+				<string>YES</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>DailyBudget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>Daily Budget</string>
+				<key>INFOPLIST_KEY_UIApplicationSceneManifest_Generation</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UILaunchScreen_Generation</key>
+				<string>YES</string>
+				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad</key>
+				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>
+				<key>INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone</key>
+				<string>UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+				</array>
+				<key>MARKETING_VERSION</key>
+				<string>1.6</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.phlippieb.DailyBudgetApp</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Release</string>
+		</dict>
+		<key>0A7B10B92C24357000474F10</key>
+		<dict>
+			<key>buildConfigurations</key>
+			<array>
+				<string>0A7B10BA2C24357000474F10</string>
+				<string>0A7B10BB2C24357000474F10</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<string>0</string>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
+		</dict>
+		<key>0A7B10BA2C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES</key>
+				<string>YES</string>
+				<key>BUNDLE_LOADER</key>
+				<string>$(TEST_HOST)</string>
+				<key>CLANG_ENABLE_MODULES</key>
+				<string>YES</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string></string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>W5W94B876N</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.2</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>za.co.retrorabbit.DailyBudgetTests</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>NO</string>
+				<key>SWIFT_OPTIMIZATION_LEVEL</key>
+				<string>-Onone</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+				<key>TEST_HOST</key>
+				<string>$(BUILT_PRODUCTS_DIR)/DailyBudget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBudget</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
+		<key>0A7B10BB2C24357000474F10</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES</key>
+				<string>YES</string>
+				<key>BUNDLE_LOADER</key>
+				<string>$(TEST_HOST)</string>
+				<key>CLANG_ENABLE_MODULES</key>
+				<string>YES</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>CURRENT_PROJECT_VERSION</key>
+				<string></string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>W5W94B876N</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.2</string>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>za.co.retrorabbit.DailyBudgetTests</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>NO</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+				<key>TEST_HOST</key>
+				<string>$(BUILT_PRODUCTS_DIR)/DailyBudget.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DailyBudget</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Release</string>
+		</dict>
+		<key>0A7B10BF2C24376A00474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AFFEEE82C32A586000D810F</string>
+				<string>0A2F5EEE2C4EE202008BB369</string>
+				<string>0A20A3D62C243A780028E5C2</string>
+				<string>9F121AB92EAA8C5F000096CB</string>
+				<string>0AFEFB602C258570004847AE</string>
+				<string>0AB5FF0A2C247C2400499D30</string>
+				<string>0A20A3E52C2471290028E5C2</string>
+				<string>0A7B10C52C24390600474F10</string>
+				<string>0AD291EB2C610D3B000836F9</string>
+				<string>0A3CABB32C31BE7400ECD1F1</string>
+				<string>0A20B1222C29731D00A26FBD</string>
+				<string>0A5946DE2C4555F000724E32</string>
+				<string>53849E5AA338481F8F6BA256</string>
+				<string>E99CBFA29F074CA39B12669C</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Features</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10C02C24377000474F10</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AFEFB622C258CBC004847AE</string>
+				<string>0A20A3D82C243AB20028E5C2</string>
+				<string>0AFEFB6D2C26A424004847AE</string>
+				<string>0AED67AE2C2944F700E5E941</string>
+				<string>0AFEFB642C258D3E004847AE</string>
+				<string>0AFEFB692C25A5EE004847AE</string>
+				<string>0A2F5EFF2C4FC297008BB369</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Models</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10C52C24390600474F10</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>Home.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7B10C62C24390600474F10</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7B10C52C24390600474F10</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A7EFA942C3DA10600641E34</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DoubleExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A7EFA952C3DA10600641E34</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7EFA942C3DA10600641E34</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4EB2C4155C60093FAAE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.entitlements</string>
+			<key>path</key>
+			<string>DailyBudgetWidgetExtension.entitlements</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0A9AE4EC2C4155F00093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB622C258CBC004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4ED2C4155FC0093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB642C258D3E004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4EE2C41560C0093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB6D2C26A424004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4EF2C4156130093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3D82C243AB20028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4F02C4156360093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A20A3DB2C243CAA0028E5C2</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0A9AE4F12C4156420093FAAE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB692C25A5EE004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AB5FF0A2C247C2400499D30</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>EditExpense.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AB5FF0B2C247C2400499D30</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AB5FF0A2C247C2400499D30</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291DA2C60F93D000836F9</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AE90CCB2C42B2C200AE921C</string>
+				<string>0A2F5EF82C4FA20A008BB369</string>
+				<string>0AD723C02C3463630015ABE6</string>
+				<string>0A2F5EF52C4FA19F008BB369</string>
+				<string>0A3A16642C60AAD800B2068B</string>
+				<string>0A3A16622C5FDD9700B2068B</string>
+				<string>0AD291DB2C60F94F000836F9</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>Widgets</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD291DB2C60F94F000836F9</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ViewModelProvider.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD291DD2C60F960000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EF82C4FA20A008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E02C60F968000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EF52C4FA19F008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E22C60F975000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3A16622C5FDD9700B2068B</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E32C60F9A9000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723C02C3463630015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E42C60F9B5000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EF52C4FA19F008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E52C60F9BE000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3A16642C60AAD800B2068B</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E62C60F9CA000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3A16622C5FDD9700B2068B</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E72C60F9D8000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A2F5EF82C4FA20A008BB369</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E82C60F9DB000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CCB2C42B2C200AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291E92C60FA21000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD291DB2C60F94F000836F9</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291EA2C60FA34000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD291DB2C60F94F000836F9</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD291EB2C610D3B000836F9</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>NavigationState.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD291EC2C610D3B000836F9</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD291EB2C610D3B000836F9</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723942C33E8220015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>UIFontExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723952C33E8220015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723942C33E8220015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723B32C3463630015ABE6</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0AE90CC72C41714700AE921C</string>
+				<string>0A9AE4F12C4156420093FAAE</string>
+				<string>0A9AE4F02C4156360093FAAE</string>
+				<string>0A451D0E2C6264FF00583173</string>
+				<string>0AD291E52C60F9BE000836F9</string>
+				<string>0A9AE4EC2C4155F00093FAAE</string>
+				<string>0AE90CCE2C42B3C400AE921C</string>
+				<string>0AE90CC42C41713500AE921C</string>
+				<string>0AE90CC92C41924C00AE921C</string>
+				<string>0A9AE4EE2C41560C0093FAAE</string>
+				<string>0A9AE4EF2C4156130093FAAE</string>
+				<string>0AD291E82C60F9DB000836F9</string>
+				<string>0A9AE4ED2C4155FC0093FAAE</string>
+				<string>0AE90CCA2C4192F900AE921C</string>
+				<string>0AE90CCD2C42B3B500AE921C</string>
+				<string>0AE90CC32C41712700AE921C</string>
+				<string>0AD291E92C60FA21000836F9</string>
+				<string>0AD291E72C60F9D8000836F9</string>
+				<string>0A4621EE2C64AE0A00E4AD97</string>
+				<string>0AE90CC62C41714400AE921C</string>
+				<string>0AD291E62C60F9CA000836F9</string>
+				<string>0AD291E32C60F9A9000836F9</string>
+				<string>0AE90CC52C41714000AE921C</string>
+				<string>0AD291E42C60F9B5000836F9</string>
+				<string>0AD723BF2C3463630015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXSourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0AD723B42C3463630015ABE6</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0AD723BC2C3463630015ABE6</string>
+				<string>0AD723BA2C3463630015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXFrameworksBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0AD723B52C3463630015ABE6</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>0AD723C32C3463650015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0AD723B62C3463630015ABE6</key>
+		<dict>
+			<key>buildConfigurationList</key>
+			<string>0AD723CB2C3463650015ABE6</string>
+			<key>buildPhases</key>
+			<array>
+				<string>0AD723B32C3463630015ABE6</string>
+				<string>0AD723B42C3463630015ABE6</string>
+				<string>0AD723B52C3463630015ABE6</string>
+			</array>
+			<key>buildRules</key>
+			<array/>
+			<key>dependencies</key>
+			<array/>
+			<key>isa</key>
+			<string>PBXNativeTarget</string>
+			<key>name</key>
+			<string>DailyBudgetWidgetExtension</string>
+			<key>productName</key>
+			<string>DailyBudgetWidgetExtension</string>
+			<key>productReference</key>
+			<string>0AD723B72C3463630015ABE6</string>
+			<key>productType</key>
+			<string>com.apple.product-type.app-extension</string>
+		</dict>
+		<key>0AD723B72C3463630015ABE6</key>
+		<dict>
+			<key>explicitFileType</key>
+			<string>wrapper.app-extension</string>
+			<key>includeInIndex</key>
+			<string>0</string>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>DailyBudgetWidgetExtension.appex</string>
+			<key>sourceTree</key>
+			<string>BUILT_PRODUCTS_DIR</string>
+		</dict>
+		<key>0AD723B82C3463630015ABE6</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AD723B92C3463630015ABE6</string>
+				<string>0AD723BB2C3463630015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>name</key>
+			<string>Frameworks</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723B92C3463630015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>wrapper.framework</string>
+			<key>name</key>
+			<string>WidgetKit.framework</string>
+			<key>path</key>
+			<string>System/Library/Frameworks/WidgetKit.framework</string>
+			<key>sourceTree</key>
+			<string>SDKROOT</string>
+		</dict>
+		<key>0AD723BA2C3463630015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723B92C3463630015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723BB2C3463630015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>wrapper.framework</string>
+			<key>name</key>
+			<string>SwiftUI.framework</string>
+			<key>path</key>
+			<string>System/Library/Frameworks/SwiftUI.framework</string>
+			<key>sourceTree</key>
+			<string>SDKROOT</string>
+		</dict>
+		<key>0AD723BC2C3463630015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723BB2C3463630015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723BD2C3463630015ABE6</key>
+		<dict>
+			<key>children</key>
+			<array>
+				<string>0AD723C22C3463650015ABE6</string>
+				<string>0AE90CB92C416F0500AE921C</string>
+				<string>0AE90CBB2C416FA700AE921C</string>
+				<string>0AE90CBF2C4170D300AE921C</string>
+				<string>0AD723BE2C3463630015ABE6</string>
+				<string>0AE90CC12C41710100AE921C</string>
+				<string>0AD723C42C3463650015ABE6</string>
+				<string>0AE90CBD2C41709C00AE921C</string>
+				<string>0AD291DA2C60F93D000836F9</string>
+			</array>
+			<key>isa</key>
+			<string>PBXGroup</string>
+			<key>path</key>
+			<string>DailyBudgetWidget</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723BE2C3463630015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DailyBudgetWidgetBundle.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723BF2C3463630015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723BE2C3463630015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723C02C3463630015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AvailableTodayWidget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723C22C3463650015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>folder.assetcatalog</string>
+			<key>path</key>
+			<string>Assets.xcassets</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723C32C3463650015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723C22C3463650015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AD723C42C3463650015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.xml</string>
+			<key>path</key>
+			<string>Info.plist</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AD723C52C3463650015ABE6</key>
+		<dict>
+			<key>containerPortal</key>
+			<string>0A7B108A2C24356D00474F10</string>
+			<key>isa</key>
+			<string>PBXContainerItemProxy</string>
+			<key>proxyType</key>
+			<string>1</string>
+			<key>remoteGlobalIDString</key>
+			<string>0AD723B62C3463630015ABE6</string>
+			<key>remoteInfo</key>
+			<string>DailyBudgetWidgetExtension</string>
+		</dict>
+		<key>0AD723C62C3463650015ABE6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXTargetDependency</string>
+			<key>target</key>
+			<string>0AD723B62C3463630015ABE6</string>
+			<key>targetProxy</key>
+			<string>0AD723C52C3463650015ABE6</string>
+		</dict>
+		<key>0AD723C72C3463650015ABE6</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AD723B72C3463630015ABE6</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>settings</key>
+			<dict>
+				<key>ATTRIBUTES</key>
+				<array>
+					<string>RemoveHeadersOnCopy</string>
+				</array>
+			</dict>
+		</dict>
+		<key>0AD723C82C3463650015ABE6</key>
+		<dict>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>dstPath</key>
+			<string></string>
+			<key>dstSubfolderSpec</key>
+			<string>13</string>
+			<key>files</key>
+			<array>
+				<string>0AD723C72C3463650015ABE6</string>
+			</array>
+			<key>isa</key>
+			<string>PBXCopyFilesBuildPhase</string>
+			<key>name</key>
+			<string>Embed Foundation Extensions</string>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
+		</dict>
+		<key>0AD723C92C3463650015ABE6</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
+				<string>AccentColor</string>
+				<key>ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME</key>
+				<string>WidgetBackground</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>DailyBudgetWidgetExtension.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>7YC4M6VD27</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>DailyBudgetWidget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>DailyBudgetWidget</string>
+				<key>INFOPLIST_KEY_NSHumanReadableCopyright</key>
+				<string></string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.2</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.6</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+					<string>@executable_path/../../Frameworks</string>
+				</array>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.phlippieb.DailyBudgetApp.DailyBudgetWidget</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SKIP_INSTALL</key>
+				<string>YES</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Debug</string>
+		</dict>
+		<key>0AD723CA2C3463650015ABE6</key>
+		<dict>
+			<key>buildSettings</key>
+			<dict>
+				<key>ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME</key>
+				<string>AccentColor</string>
+				<key>ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME</key>
+				<string>WidgetBackground</string>
+				<key>CODE_SIGN_ENTITLEMENTS</key>
+				<string>DailyBudgetWidgetExtension.entitlements</string>
+				<key>CODE_SIGN_STYLE</key>
+				<string>Automatic</string>
+				<key>DEVELOPMENT_TEAM</key>
+				<string>7YC4M6VD27</string>
+				<key>GENERATE_INFOPLIST_FILE</key>
+				<string>YES</string>
+				<key>INFOPLIST_FILE</key>
+				<string>DailyBudgetWidget/Info.plist</string>
+				<key>INFOPLIST_KEY_CFBundleDisplayName</key>
+				<string>DailyBudgetWidget</string>
+				<key>INFOPLIST_KEY_NSHumanReadableCopyright</key>
+				<string></string>
+				<key>IPHONEOS_DEPLOYMENT_TARGET</key>
+				<string>17.2</string>
+				<key>MARKETING_VERSION</key>
+				<string>1.6</string>
+				<key>LD_RUNPATH_SEARCH_PATHS</key>
+				<array>
+					<string>$(inherited)</string>
+					<string>@executable_path/Frameworks</string>
+					<string>@executable_path/../../Frameworks</string>
+				</array>
+				<key>PRODUCT_BUNDLE_IDENTIFIER</key>
+				<string>dev.phlippieb.DailyBudgetApp.DailyBudgetWidget</string>
+				<key>PRODUCT_NAME</key>
+				<string>$(TARGET_NAME)</string>
+				<key>SKIP_INSTALL</key>
+				<string>YES</string>
+				<key>SWIFT_EMIT_LOC_STRINGS</key>
+				<string>YES</string>
+				<key>SWIFT_VERSION</key>
+				<string>5.0</string>
+				<key>TARGETED_DEVICE_FAMILY</key>
+				<string>1,2</string>
+			</dict>
+			<key>isa</key>
+			<string>XCBuildConfiguration</string>
+			<key>name</key>
+			<string>Release</string>
+		</dict>
+		<key>0AD723CB2C3463650015ABE6</key>
+		<dict>
+			<key>buildConfigurations</key>
+			<array>
+				<string>0AD723C92C3463650015ABE6</string>
+				<string>0AD723CA2C3463650015ABE6</string>
+			</array>
+			<key>defaultConfigurationIsVisible</key>
+			<string>0</string>
+			<key>defaultConfigurationName</key>
+			<string>Release</string>
+			<key>isa</key>
+			<string>XCConfigurationList</string>
+		</dict>
+		<key>0AE90CB92C416F0500AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetEntity.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CBB2C416FA700AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetEntityQuery.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CBD2C41709C00AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>SelectBudgetIntent.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CBF2C4170D300AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetEntry.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CC12C41710100AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>DailyBudgetWidgetTimelineProvider.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CC32C41712700AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CB92C416F0500AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CC42C41713500AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CBB2C416FA700AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CC52C41714000AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CBD2C41709C00AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CC62C41714400AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CBF2C4170D300AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CC72C41714700AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AE90CC12C41710100AE921C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CC92C41924C00AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A7EFA942C3DA10600641E34</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CCA2C4192F900AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFFEEE82C32A586000D810F</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CCB2C42B2C200AE921C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AvailableAndSpentTodayWidget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AE90CCD2C42B3B500AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3381372C32FF3B00FC378F</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AE90CCE2C42B3C400AE921C</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0A3CABAF2C300DD300ECD1F1</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AED67AE2C2944F700E5E941</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>CurrentDate.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AED67AF2C2944F700E5E941</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AED67AE2C2944F700E5E941</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFD72312C26AFF200FF89D7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetModelTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFD72322C26AFF200FF89D7</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFD72312C26AFF200FF89D7</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFD72332C26B9A600FF89D7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetProgressInfoTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFD72342C26B9A600FF89D7</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFD72332C26B9A600FF89D7</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB602C258570004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>EditBudget.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB612C258570004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB602C258570004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB622C258CBC004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetModel.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB632C258CBC004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB622C258CBC004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB642C258D3E004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ExpenseModel.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB652C258D3E004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB642C258D3E004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB672C259C46004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>OptionalExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB682C259C46004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB672C259C46004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB692C25A5EE004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>UnitProviding.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB6A2C25A5EE004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB692C25A5EE004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB6B2C25D128004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>ArrayExtensions.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB6C2C25D128004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB6B2C25D128004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB6D2C26A424004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>CalendarDate.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB6E2C26A424004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB6D2C26A424004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFEFB6F2C26A4EC004847AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>CalendarDateTests.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFEFB702C26A4EC004847AE</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFEFB6F2C26A4EC004847AE</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>0AFFEEE82C32A586000D810F</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AmountText.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>0AFFEEE92C32A586000D810F</key>
+		<dict>
+			<key>fileRef</key>
+			<string>0AFFEEE82C32A586000D810F</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>20F986E592194FE7A9647EFD</key>
+		<dict>
+			<key>fileRef</key>
+			<string>53849E5AA338481F8F6BA256</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>41DD3936AFB94A5FA8C50514</key>
+		<dict>
+			<key>fileRef</key>
+			<string>6F7A5AE36B494D90AC5C6546</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>53849E5AA338481F8F6BA256</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>Settings.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>6F7A5AE36B494D90AC5C6546</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>PrimaryBudgetManager.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>9F121AB92EAA8C5F000096CB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>BudgetsList.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>9F121ABA2EAA8C61000096CB</key>
+		<dict>
+			<key>fileRef</key>
+			<string>9F121AB92EAA8C5F000096CB</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+		<key>E99CBFA29F074CA39B12669C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+			<key>path</key>
+			<string>AddExpenseIntent.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+		</dict>
+		<key>FAFCC726E3CB4B129C4AD75F</key>
+		<dict>
+			<key>fileRef</key>
+			<string>E99CBFA29F074CA39B12669C</string>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+		</dict>
+	</dict>
+	<key>rootObject</key>
+	<string>0A7B108A2C24356D00474F10</string>
+</dict>
+</plist>
