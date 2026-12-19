@@ -2,7 +2,8 @@ import SwiftUI
 import SwiftData
 
 struct ViewBudget: View {
-  @State var budget: BudgetModel
+  let budget: BudgetModel
+  @Binding var showingBudgetsList: Bool
   
   @EnvironmentObject private var currentDate: CurrentDate
   @Environment(\.modelContext) private var modelContext
@@ -11,6 +12,7 @@ struct ViewBudget: View {
   @State private var editingExpense: ExpenseModel??
   @State private var showingTip = false
   @State private var isPrimary = false
+  @State private var showingSettings = false
   
   private var info: BudgetProgressInfo {
     .init(budget: budget, date: currentDate.value.calendarDate)
@@ -30,7 +32,7 @@ struct ViewBudget: View {
       
       Section("Recent expenses") {
         RecentExpenses(
-          budget: $budget,
+          budget: budget,
           editingExpense: $editingExpense)
       }
       
@@ -61,6 +63,19 @@ struct ViewBudget: View {
     .navigationTitle(info.budget.name)
     .navigationBarTitleDisplayMode(.inline)
     
+    .toolbar {
+      ToolbarItem(placement: .topBarLeading) {
+        Button { showingBudgetsList = true } label: {
+          Image(systemName: "list.bullet")
+        }
+      }
+      ToolbarItem(placement: .topBarTrailing) {
+        Button { showingSettings = true } label: {
+          Image(systemName: "gearshape")
+        }
+      }
+    }
+    
     .onAppear {
       DispatchQueue.main
         .asyncAfter(deadline: .now() + 0.3) {
@@ -81,6 +96,10 @@ struct ViewBudget: View {
       EditExpense(
         expense: $editingExpense,
         associatedBudget: info.budget)
+    }
+    
+    .sheet(isPresented: $showingSettings) {
+      Settings()
     }
   }
   
@@ -228,7 +247,7 @@ private struct BudgetInfo: View {
 // MARK: Recent expenses section -
 
 private struct RecentExpenses: View {
-  @Binding var budget: BudgetModel
+  let budget: BudgetModel
   @Binding var editingExpense: ExpenseModel??
   
   private var listedExpenses: [ExpenseModel] {
@@ -262,7 +281,7 @@ private struct RecentExpenses: View {
         .buttonStyle(PlainButtonStyle())
       }
       
-      NavigationLink(destination: ViewExpenses(budget: $budget)) {
+      NavigationLink(destination: ViewExpenses(budget: budget)) {
         Text("View all")
       }
     }
@@ -322,7 +341,7 @@ private struct RecentExpenses: View {
   budget.expenses = expenses
   
   return NavigationView {
-    ViewBudget(budget: budget)
+    ViewBudget(budget: budget, showingBudgetsList: .constant(false))
   }
   .modelContainer(container)
   .environmentObject(CurrentDate())

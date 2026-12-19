@@ -1,8 +1,6 @@
 import SwiftUI
 
 struct AppInfo: View {
-  @EnvironmentObject private var whatsNew: WhatsNewController
-  
   var body: some View {
     if #available(iOS 26, *) {
       getBody()
@@ -32,16 +30,6 @@ struct AppInfo: View {
         if let appVersion = AppVersion() {
           Text("Version \(appVersion.stringValue)")
             .foregroundStyle(.gray)
-          
-          if !whatsNew.shouldDisplay {
-            Button {
-              withAnimation {
-                whatsNew.markAsSeen(false, for: .widgets)
-              }
-            } label: {
-              Image(systemName: "sparkles").frame(height: 16)
-            }
-          }
         }
       }
       .padding()
@@ -51,5 +39,4 @@ struct AppInfo: View {
 
 #Preview {
   AppInfo()
-    .environmentObject(WhatsNewController())
 }

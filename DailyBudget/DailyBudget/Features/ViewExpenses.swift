@@ -2,7 +2,7 @@ import SwiftUI
 import SwiftData
 
 struct ViewExpenses: View {
-  @Binding var budget: BudgetModel
+  let budget: BudgetModel
   
   @State private var editingExpense: ExpenseModel??
   @Environment(\.modelContext) private var modelContext: ModelContext
@@ -103,7 +103,7 @@ private extension ViewExpenses {
   budget.expenses = expenses
   
   return NavigationView {
-    ViewExpenses(budget: .constant(budget))
+    ViewExpenses(budget: budget)
       .modelContainer(container)
       .environmentObject(CurrentDate())
   }

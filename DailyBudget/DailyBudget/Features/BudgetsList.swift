@@ -3,6 +3,7 @@ import SwiftUI
 struct BudgetsList: View {
   let title: String
   let budgets: [BudgetModel]
+  let onSelect: (BudgetModel) -> Void
   
   var budgetsByYear: [(String, [BudgetModel])] {
     Dictionary(grouping: budgets) { budget in
@@ -13,20 +14,21 @@ struct BudgetsList: View {
   }
   
   var body: some View {
-      List {
-        ForEach(budgetsByYear, id: \.0) { (year, budgets) in
-          Section(year) {
-            ForEach(budgets) { budget in
-              NavigationLink {
-                ViewBudget(budget: budget)
-              } label: {
-                BudgetListItem(item: budget)
-              }
+    List {
+      ForEach(budgetsByYear, id: \.0) { (year, budgets) in
+        Section(year) {
+          ForEach(budgets) { budget in
+            Button {
+              onSelect(budget)
+            } label: {
+              BudgetListItem(item: budget)
             }
+            .buttonStyle(.plain)
           }
         }
       }
-      .navigationTitle(title)
-      .navigationBarTitleDisplayMode(.inline)
     }
+    .navigationTitle(title)
+    .navigationBarTitleDisplayMode(.inline)
+  }
 }

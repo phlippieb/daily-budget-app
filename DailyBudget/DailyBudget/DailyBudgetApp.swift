@@ -7,13 +7,12 @@ import AppIntents
 struct DailyBudgetApp: App {
   private var currentDate = CurrentDate()
   @AppStorage("appearance_preference") private var appearancePreference: Int = 0
-  @StateObject var navigation = NavigationState()
   
   private let container = try! ModelContainer(for: BudgetModel.self)
   
   var body: some Scene {
     WindowGroup {
-      Home()
+      AppRootView()
       
       // MARK: Provide persistent model container
         .modelContainer(container)
@@ -27,12 +26,6 @@ struct DailyBudgetApp: App {
           PrimaryBudgetManager.autoCreateIfNeeded(context: container.mainContext)
         }
       
-      // MARK: Provide What's New controller
-        .environmentObject(WhatsNewController())
-      
-      // MARK: Provide navigation
-        .environmentObject(navigation)
-      
       // MARK: Appearance
         .preferredColorScheme(.init(appearancePreference: appearancePreference))
       
@@ -45,13 +38,7 @@ struct DailyBudgetApp: App {
       
       // MARK: Respond to opening a URL
         .onOpenURL { url in
-          navigation.handle(url: url, in: container.mainContext)
-        }
-      
-      // MARK: Migration and auto-creation
-        .onAppear {
-          PrimaryBudgetManager.migrateExistingUserIfNeeded(context: container.mainContext)
-          PrimaryBudgetManager.autoCreateIfNeeded(context: container.mainContext)
+          NotificationCenter.default.post(name: OpenBudgetURLNotification, object: url)
         }
     }
   }
